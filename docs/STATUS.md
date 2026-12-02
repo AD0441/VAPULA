@@ -4,11 +4,11 @@
 
 **Línea base:** [REQUIREMENTS.md v1.1](REQUIREMENTS.md).
 
-**Descarga pública comprobada:** [0.1.4 preliminar](https://github.com/AD0441/VAPULA/releases/tag/v0.1.4). Los cierres de V2 y V1 conservan sus referencias a [0.1.3](https://github.com/AD0441/VAPULA/releases/tag/v0.1.3) y [0.1.1](https://github.com/AD0441/VAPULA/releases/tag/v0.1.1).
+**Descarga pública comprobada:** [0.2.0-dev.2 preliminar](https://github.com/AD0441/VAPULA/releases/tag/v0.2.0-dev.2), con build interna 0.2.0 (6d2). Los cierres de V2 y V1 conservan sus referencias a [0.1.3](https://github.com/AD0441/VAPULA/releases/tag/v0.1.3) y [0.1.1](https://github.com/AD0441/VAPULA/releases/tag/v0.1.1).
 
 **Cierre V3 del 10 de noviembre de 2026.** La 0.1.4, build 5, se publicó y su arranque instalado se comprobó en ese corte. [Commit `75ada78`](https://github.com/AD0441/VAPULA/commit/75ada78231628f87a6faa85e437670f89e8ee10a) · [CI satisfactoria](https://github.com/AD0441/VAPULA/actions/runs/42828113814).
 
-**Desarrollo de 0.2 en curso.** Build local 0.2.0 (6d2) instalada en `/Applications/VAPULA.app`. Nombres/notas, duplicado, rehacer y ambos sentidos de ordenación incorporados. Pasaron 90 pruebas en 19 suites y se verificaron los 38 archivos del paquete instalado. La [CI del avance](https://github.com/AD0441/VAPULA/actions/runs/46792145759) pasó sobre `b74b354`. El autor confirmó el funcionamiento de nombres/notas, duplicado y deshacer/rehacer tras abrir 6d2. El autor confirmó también el control de ordenación ascendente/descendente en esa build. [Registro de la entrega](CRAFT-0.2-WORKFLOW.md).
+**Avance preliminar de 0.2 publicado.** La 0.2.0-dev.2 contiene la build interna 0.2.0 (6d2), instalada en `/Applications/VAPULA.app`. Nombres/notas, duplicado, rehacer y ambos sentidos de ordenación incorporados. Pasaron 90 pruebas en 19 suites y se verificaron los 38 archivos del paquete instalado. La [CI del avance](https://github.com/AD0441/VAPULA/actions/runs/46792145759) pasó sobre `b74b354`. El autor confirmó el funcionamiento de nombres/notas, duplicado y deshacer/rehacer tras abrir 6d2. El autor confirmó también el control de ordenación ascendente/descendente en esa build. [Registro de la entrega](CRAFT-0.2-WORKFLOW.md).
 
 **Documentación/identidad revisada:** [`7caa136`](https://github.com/AD0441/VAPULA/commit/7caa1364daf87f4d4e480924c399bae8f79ea4fd), incorporando después este inventario.
 
@@ -49,7 +49,7 @@ Son cantidades de requisitos, con tamaños distintos; no un porcentaje de avance
 - **Núcleo e integración:** 90 funciones Swift Testing en 19 suites en release. Incluyen aceptación portable, cuatro SIGKILL, regresiones de alcance CSV y nuevas comprobaciones de metadatos, duplicado, historial y ordenación. [Salida actual](evidence/test-craft-02-release.txt), [avance de 0.2](CRAFT-0.2-WORKFLOW.md). Las 81 pruebas del cierre V3 conservan su [registro fechado][v3].
 - **Estadística:** 1.356 valores escalares de referencia independientes, con definiciones y tolerancias. No equivalen a 1.356 pruebas visuales. [Validación estadística][numerical].
 - **Aplicación real:** 0.1.3 reabrió 12 cajas/2 versiones/2 resultados y exportó 1 resultado seleccionado con 8 gráficos; MD y PDF de 10 páginas muestran la versión/build reales. [Aceptación V2][v2]. El recorrido base de 31 filas sigue registrado. El lote 1 añade borradores, conversión con cuatro pérdidas/cancelación/aceptación, recuperación visible y PDF/MD selectivos sobre cuatro filas sintéticas. [Lote 1][integritystage], [registro base][native], [capturas base][screenshots]. El [lote 2][usability] añade navegación, ES/EN, diagnóstico HEX, ocho formas, PDF/MD y reapertura con ocho filas sintéticas. No se revisaron todas las combinaciones de métodos, estilos, idiomas y temas.
-- **Distribución:** ZIP arm64 0.1.4 descargado de la release y cotejado con el paquete probado. SHA-256, extracción limpia, firma estricta ad hoc y comparación de 38 archivos comprobados. Los dos ZIP locales conservados corresponden a 0.1.3 y 0.1.4. [Integridad 0.1.4][integrity], [notas de release][release]. No hay Developer ID/notarización ni calificación en otro Mac/macOS mínimo.
+- **Distribución:** ZIP arm64 0.2.0-dev.2 descargado de la release y cotejado con la app 6d2 instalada. SHA-256, extracción limpia, firma estricta ad hoc y comparación de 38 archivos comprobados. Los dos ZIP locales conservados corresponden a 0.1.4 y 0.2.0-dev.2. [Integridad del paquete][integrity], [notas de release][release]. No hay Developer ID/notarización ni calificación en otro Mac/macOS mínimo.
 - **CI de entregas recientes:** [0.1.1](https://github.com/AD0441/VAPULA/actions/runs/41450849893) y [0.1.2](https://github.com/AD0441/VAPULA/actions/runs/41569142256) satisfactorias. [0.1.3](https://github.com/AD0441/VAPULA/actions/runs/41574435557) satisfactoria sobre el commit de código `0fd6a11`. [0.1.4](https://github.com/AD0441/VAPULA/actions/runs/42828113814) satisfactoria sobre el commit `75ada78`.
 - **CI histórica:** ejecuciones satisfactorias de [main del código publicado](https://github.com/AD0441/VAPULA/actions/runs/41325036372), [tag 0.1.0](https://github.com/AD0441/VAPULA/actions/runs/41325199928) y [documentación de familia](https://github.com/AD0441/VAPULA/actions/runs/41332703840). CI no demuestra accesibilidad ni compatibilidad visual con todos los sistemas.
 
@@ -243,8 +243,8 @@ El autor autorizó continuar con la siguiente etapa el 2 de noviembre; se entreg
 [native]: evidence/integrated-native-review.json
 [screenshots]: screenshots/README.md
 [pdfsample]: evidence/VAPULA-flujo-final.pdf
-[integrity]: evidence/bundle-integrity-0.1.4.json
-[release]: RELEASE-0.1.4.md
+[integrity]: evidence/bundle-integrity-0.2.0-dev.2.json
+[release]: RELEASE-0.2.0-dev.2.md
 [limits]: LIMITATIONS.md
 [projecttests]: ../Tests/VapulaTests/ProjectDataTests.swift
 [workflowtests]: ../Tests/VapulaTests/WorkflowExecutionTests.swift

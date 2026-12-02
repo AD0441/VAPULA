@@ -36,6 +36,8 @@ Orange Canvas distribuye su código bajo GPLv3 y Warp declara MIT para WarpCore/
 
 FLU-08 conserva el estado parcial por la selección múltiple pendiente de alcance. EDT-04 se registra como implementado tras la confirmación del control de ordenación, junto a las pruebas de integración y la agregación disponible. El registro de desarrollo complementa los cierres fechados de las releases anteriores.
 
+La [versión preliminar 0.2.0-dev.2](https://github.com/AD0441/VAPULA/releases/tag/v0.2.0-dev.2) publica la misma build 6d2. El ZIP y su suma se descargaron de GitHub y se cotejaron con los 38 archivos de la app instalada. [Notas de distribución](RELEASE-0.2.0-dev.2.md).
+
 ## Alcance pendiente
 
 La selección múltiple de cajas conserva su condición de propuesta dentro de FLU-08. El resto del alcance de 0.2 se mantiene en REQUIREMENTS.md y STATUS.md. El cierre global requiere sus comprobaciones de informes, accesibilidad, idiomas, rendimiento y compatibilidad.

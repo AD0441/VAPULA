@@ -101,5 +101,11 @@
     "id": 46792145759,
     "url": "https://github.com/AD0441/VAPULA/actions/runs/46792145759",
     "conclusion": "success"
+  },
+  "publication": {
+    "tag": "v0.2.0-dev.2",
+    "url": "https://github.com/AD0441/VAPULA/releases/tag/v0.2.0-dev.2",
+    "archive_sha256": "e877de7d19b5457d77ab93f0551ad2365e3a2666054fe14782a622da947a7904",
+    "public_download_matches_installed_bundle": true
   }
 }
