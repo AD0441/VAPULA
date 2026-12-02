@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.0 · development · 2026-12-01
+
+- Persist custom workflow node names and notes while preserving automatic task labels and applied results.
+- Duplicate applied configuration with a new node identity, nearby placement and independent execution outputs.
+- Add redo alongside the existing bounded undo history and preserve matching chart previews when restoring a graph.
+- Offer ascending and descending preparation order, including saved direction and inspector drafts.
+- Pass 90 release tests in 19 suites and verify the installed development bundle. Native visual acceptance is pending. See docs/CRAFT-0.2-WORKFLOW.md.
+
 ## 0.1.4 · 2026-11-10
 
 - Use window coordinates for box and canvas gestures. Preview positions during the drag and commit one move on release.

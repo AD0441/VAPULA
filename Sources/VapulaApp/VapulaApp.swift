@@ -57,7 +57,19 @@ struct VapulaApp: App {
         Button(L("Ejecutar paso seleccionado")) { if let id = workspace.workflowNodeID { workspace.executeWorkflowNode(id) } }.keyboardShortcut(.return).disabled(workspace.workflowNodeID == nil || workspace.busy)
         Button(L("Ajustar al lienzo")) { workspace.workflowFitRequest += 1 }.keyboardShortcut("0")
         Divider()
-        Button(L("Deshacer cambio del flujo"), action: workspace.undoWorkflow).keyboardShortcut("z").disabled(!workspace.workflowUndoAvailable || workspace.busy)
+        Button(L("Nombre y notas…")) {
+          if let id = workspace.workflowNodeID { workspace.editWorkflowDetails(id) }
+        }.keyboardShortcut("n", modifiers: [.command, .option])
+          .disabled(workspace.workflowNodeID == nil || workspace.busy || workspace.workflowDetailsRequest != nil)
+        Button(L("Duplicar caja")) {
+          if let id = workspace.workflowNodeID { workspace.duplicateWorkflowNode(id) }
+        }.keyboardShortcut("d")
+          .disabled(workspace.workflowNodeID == nil || workspace.busy || workspace.workflow.nodes.count >= 500 || workspace.workflowDetailsRequest != nil)
+        Divider()
+        Button(L("Deshacer cambio del flujo"), action: workspace.undoWorkflow).keyboardShortcut("z")
+          .disabled(!workspace.workflowUndoAvailable || workspace.busy || workspace.workflowDetailsRequest != nil)
+        Button(L("Rehacer cambio del flujo"), action: workspace.redoWorkflow).keyboardShortcut("z", modifiers: [.command, .shift])
+          .disabled(!workspace.workflowRedoAvailable || workspace.busy || workspace.workflowDetailsRequest != nil)
       }
       CommandMenu(L("Paneles")) {
         Toggle(L("Biblioteca"), isOn: $workspace.workflowSidebar).keyboardShortcut("1", modifiers: [.command, .option])

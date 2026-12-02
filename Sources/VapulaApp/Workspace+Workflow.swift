@@ -51,9 +51,7 @@ extension Workspace {
   }
   func rememberWorkflow() {
     workflowUnsaved = true
-    workflowHistory.append(workflow)
-    if workflowHistory.count > 60 { workflowHistory.removeFirst() }
-    workflowUndoAvailable = true
+    workflowHistory.record(workflow)
   }
   func persistWorkflow() {
     guard project != nil, !busy else { workflowUnsaved = true; return }
@@ -68,11 +66,61 @@ extension Workspace {
     }
   }
   func undoWorkflow() {
-    guard !busy, let previous = workflowHistory.popLast() else { return }
-    workflow = previous; workflowUndoAvailable = !workflowHistory.isEmpty
+    guard !busy, workflowDetailsRequest == nil, let previous = workflowHistory.undo(workflow) else { return }
+    restoreWorkflow(previous)
+  }
+  func redoWorkflow() {
+    guard !busy, workflowDetailsRequest == nil, let next = workflowHistory.redo(workflow) else { return }
+    restoreWorkflow(next)
+  }
+  private func restoreWorkflow(_ document: DataWorkflow) {
+    workflow = document
+    workflowUnsaved = true
+    workflowCharts = workflowCharts.filter { id, output in
+      workflow.nodes.contains { node in
+        node.id == id && !node.dirty && node.task == .chart(output.request)
+          && workflowInput(node)?.id == output.datasetID
+      }
+    }
     inspectorRevision += 1
-    workflowNodeID = workflow.nodes.last?.id; persistWorkflow()
+    workflowConnection = nil
+    if !workflow.nodes.contains(where: { $0.id == workflowNodeID }) { workflowNodeID = workflow.nodes.last?.id }
+    persistWorkflow()
     workflowFitRequest += 1
+  }
+  func editWorkflowDetails(_ id: UUID) {
+    guard !busy, let node = workflow.nodes.first(where: { $0.id == id }) else { return }
+    workflowDetailsRequest = node
+  }
+  func saveWorkflowDetails(_ id: UUID, name: String, notes: String) -> Bool {
+    guard !busy, project != nil else { return false }
+    do {
+      var proposed = workflow
+      if try proposed.updateDetails(of: id, name: name, notes: notes) {
+        rememberWorkflow()
+        workflow = proposed
+        persistWorkflow()
+      }
+      return true
+    } catch { self.error = error.localizedDescription; return false }
+  }
+  func duplicateWorkflowNode(_ id: UUID) {
+    guard !busy, let node = workflow.nodes.first(where: { $0.id == id }), project != nil else { return }
+    do {
+      var proposed = workflow
+      let copyID = try proposed.duplicate(id, name: L("\(String(node.displayName.prefix(168))) · copia"))
+      rememberWorkflow()
+      workflow = proposed
+      workflowNodeID = copyID
+      workflowFocusID = copyID
+      switch node.kind {
+      case .analyze, .quality: workflowTab = .result
+      case .chart: workflowTab = .chart
+      case .report: workflowTab = .report
+      default: workflowTab = .data
+      }
+      persistWorkflow()
+    } catch { self.error = error.localizedDescription }
   }
   func selectWorkflowNode(_ id: UUID) {
     guard !busy, let node = workflow.nodes.first(where: { $0.id == id }) else { return }
@@ -139,7 +187,7 @@ extension Workspace {
         .map { inspectorDrafts[$0] != nil } == true
     }
     guard pending.isEmpty else {
-      error = L("Hay cambios sin aplicar en «\(pending[0].name)». Abre su inspector y aplícalos, o descarta ese borrador, antes de ejecutar esta rama.")
+      error = L("Hay cambios sin aplicar en «\(pending[0].displayName)». Abre su inspector y aplícalos, o descarta ese borrador, antes de ejecutar esta rama.")
       return
     }
     if let id { workflowNodeID = id }

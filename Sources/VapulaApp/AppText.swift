@@ -13,6 +13,7 @@ func D(_ message: String) -> String { InterfaceText.diagnostic(message, in: Inte
 
 extension WorkflowNode {
   var displayName: String {
+    if let customName { return customName }
     // A user-supplied chart title or source filename is never a translation key.
     switch task {
     case .data: return name

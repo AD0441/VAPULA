@@ -13,7 +13,23 @@ struct WorkbenchInspector: View {
       if let node = workspace.workflowNode {
         VStack(alignment: .leading, spacing: 10) {
           Label(T(node.kind.title), systemImage: node.kind.symbol).font(.system(size: 11)).foregroundStyle(node.kind.ink)
-          Text(node.displayName).font(.system(size: 17, weight: .semibold)).lineLimit(3).help(node.name).fixedSize(horizontal: false, vertical: true)
+          HStack(alignment: .top) {
+            Text(node.displayName).font(.system(size: 17, weight: .semibold)).lineLimit(3).help(node.displayName).fixedSize(horizontal: false, vertical: true)
+            Spacer(minLength: 4)
+            Menu {
+              Button(L("Nombre y notas…")) { workspace.editWorkflowDetails(node.id) }
+              Button(L("Duplicar caja")) { workspace.duplicateWorkflowNode(node.id) }
+                .disabled(workspace.workflow.nodes.count >= 500)
+            } label: { Image(systemName: "ellipsis.circle") }
+              .menuStyle(.borderlessButton).menuIndicator(.hidden).fixedSize()
+              .accessibilityLabel(L("Acciones de la caja")).disabled(workspace.busy)
+          }
+          if let notes = node.notes {
+            DisclosureGroup(L("Notas")) {
+              Text(notes).font(.caption).textSelection(.enabled).frame(maxWidth: .infinity, alignment: .leading)
+                .lineLimit(6).help(notes)
+            }.font(.caption)
+          }
           HStack(spacing: 5) {
             Image(systemName: node.lastError != nil ? "exclamationmark.circle" : node.dirty ? "circle.dashed" : "checkmark.circle.fill")
             Text(T(node.lastError != nil ? "Revisa la configuración" : !node.task.configured ? "Por configurar" : node.dirty ? "Por ejecutar" : "Resultado disponible"))

@@ -1,0 +1,274 @@
+Building for production...
+[Computing dependencies]
+[1 / 6] Cduckdb
+[2 / 5] VapulaTests-product
+[3 / 6] VapulaTests-product
+[5 / 6] VapulaTests-product
+[8 / 8] VapulaTests-product
+[9 / 9] VapulaTests-product
+Build complete! (43,50 s)
+Test Suite 'All tests' started at 2026-12-01 22:02:03.046.
+Test Suite 'All tests' passed at 2026-12-01 22:02:03.050.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.004) seconds
+◇ Test run started.
+↳ Testing Library Version: 2403
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite CastPreviewTests started.
+◇ Suite ReportAcceptanceTests started.
+◇ Suite WorkflowExecutionTests started.
+◇ Suite WorkflowEditingAcceptanceTests started.
+◇ Suite ImportFailureTests started.
+◇ Suite ProjectDataTests started.
+◇ Suite PersistenceFailureTests started.
+◇ Suite InspectorDraftsTests started.
+◇ Suite ImportDiagnosticTests started.
+◇ Suite WorkflowEditingTests started.
+◇ Suite ReportSelectionTests started.
+◇ Suite PerformanceTests started.
+◇ Suite ExpandedWorkflowTests started.
+◇ Suite ExpandedStatisticsTests started.
+◇ Test previewCountsOnlyNewNullsAndRequiresMatchingApproval() started.
+◇ Test workflowCannotReuseApprovalAfterUpstreamVersionChanges() started.
+◇ Test anUnversionedExportDoesNotInventARelease() started.
+◇ Test exportsIdentifyTheirProducingVersionAndBuild(release:) started.
+◇ Suite InterfacePolishTests started.
+◇ Test sourceIdentityMustMatchItsDeclaredOutput() started.
+◇ Test oldProjectsAcquireAProvenanceGraphWithoutRewritingTables() started.
+◇ Test graphValidationRejectsCyclesAndWrongKinds() started.
+◇ Test actualWorkflowRunsBothBranchesAndKeepsThePortableGraph() started.
+◇ Test duplicateExecutesIndependentlyAndPersistsNamesNotesAndSortDirection() started.
+◇ Test malformedInputExplainsHowToRetryWithoutPublishingInternalSQL() started.
+◇ Suite PDFReportTests started.
+◇ Test representativeDataKeepsVersionsAndSelectedExportsAfterPortableReopen() started.
+◇ Test failedManifestWriteLeavesNoReferencedPartialVersion() started.
+◇ Test draftsAreIsolatedByProjectNodeAndInputVersion() started.
+◇ Test failedImportIsRecoverableAndExistingExportsAreProtected() started.
+◇ Test identifierAndValueInjectionCannotExecuteSQL() started.
+◇ Test preCancelledImportCannotCommit() started.
+◇ Test futureManifestSchemaIsRejected() started.
+◇ Test diagnosticKeepsReadingContextAndOmitsInternalQueries() started.
+◇ Test supportedFailureCategoriesHaveActionableMessages(input:) started.
+◇ Test regionalCSVAndBOMAreAccepted() started.
+◇ Test copyingRejectsAnInvalidNameAndTheNodeLimitWithoutPartialInsertion() started.
+◇ Test allTypedTransformationsAreReproducible() started.
+◇ Suite ProjectSessionTests started.
+◇ Test copiesStayWithinTheCanvasNearItsEdges(_:) started.
+◇ Test undoRedoPreserveGraphStatesAndNewEditsDiscardTheOldFuture() started.
+◇ Test invalidDetailsLeaveTheGraphUntouched() started.
+◇ Test duplicatedCastsRequireASeparateLossReview() started.
+◇ Test historyIsBoundedAndCanStartFreshForAnotherProject() started.
+◇ Test staleOrForeignSelectionsCannotBeExported() started.
+◇ Test namesAndNotesKeepAppliedResultsAndDecodeOlderProjects() started.
+◇ Test reportBoxAndIndividualResultExcludeUnrelatedBranches() started.
+◇ Test wholeProjectIncludesHistoryAndCountsChartsNotYetExecuted() started.
+◇ Suite CleaningTests started.
+➜ Test millionRowsImportProfileAndPage() skipped.
+◇ Test csvReportUsesExecutedAnalysesEvenWithPendingChartBranches() started.
+◇ Suite StatisticsTests started.
+◇ Test endToEndPortableProjectKeepsOriginalAndResults() started.
+◇ Test copiesKeepInputsButNeverReuseExecutionOutputsOrApprovals() started.
+◇ Test case passing 1 argument release → ("9.8.7", "654") to exportsIdentifyTheirProducingVersionAndBuild(release:) started.
+◇ Test csvRequiresMetricsAndIsIndependentOfTheFigureLimit() started.
+◇ Test largeIntegerDistinctCountsAreExactAndRemoteAndGlobPathsAreRejected() started.
+◇ Test case passing 1 argument release → ("0.1.3", "4") to exportsIdentifyTheirProducingVersionAndBuild(release:) started.
+◇ Test pairedTMatchesIndependentSciPyReferences() started.
+◇ Test oneSampleTMatchesIndependentSciPyReferences() started.
+◇ Test oneSampleTRejectsInsufficientNonfiniteAndConstantData(_:) started.
+◇ Test oneSampleTRejectsInvalidReferenceAndOverflow() started.
+◇ Test pairedTRejectsUnmatchedOrDegenerateDifferences() started.
+◇ Test classicalANOVAMatchesIndependentSciPyReferences() started.
+◇ Test chiSquareMatchesUncorrectedSciPyReferencesAndSparseDiagnostics() started.
+◇ Test mannWhitneyDirectionAndTwoSidedProbabilityRemainConsistent() started.
+◇ Test chiSquareRejectsMalformedNegativeEmptyMarginalAndHugeCounts() started.
+◇ Test mannWhitneyRejectsNonfiniteAndAllTiedSamples() started.
+◇ Test tTestsRejectInvalidAlpha(_:) started.
+◇ Test independenceReturnsZeroChiSquareAndUnitProbability() started.
+◇ Test mannWhitneyMatchesTieCorrectedAsymptoticSciPyReferences() started.
+◇ Test ANOVARejectsMissingGroupsNonfiniteDataAndZeroWithinVariation() started.
+◇ Test case passing 1 argument input → ("UTF-8", "Convierte") to supportedFailureCategoriesHaveActionableMessages(input:) started.
+◇ Test case passing 1 argument input → ("Wildcard characters", "Renombra") to supportedFailureCategoriesHaveActionableMessages(input:) started.
+◇ Test case passing 1 argument input → ("at most 256 columns", "Divide") to supportedFailureCategoriesHaveActionableMessages(input:) started.
+◇ Test case passing 1 argument input → ("Parquet footer", "completo") to supportedFailureCategoriesHaveActionableMessages(input:) started.
+◇ Test case passing 1 argument input → ("Permission denied", "permiso") to supportedFailureCategoriesHaveActionableMessages(input:) started.
+◇ Test case passing 1 argument y → -100000.0 to copiesStayWithinTheCanvasNearItsEdges(_:) started.
+◇ Test case passing 1 argument y → 100000.0 to copiesStayWithinTheCanvasNearItsEdges(_:) started.
+◇ Test chartStylesPersistWithProjectAndHistogramUsesRequestedBins() started.
+◇ Test earlierSchemaOneProjectsWithoutOptionalPresentationFieldsStillDecode() started.
+◇ Test newGeneralTestsUseTheSelectedVersionAndExplicitExclusions() started.
+◇ Test contrastMatchesBlackWhiteAndRejectsInvalidInput() started.
+◇ Test invalidRGBDoesNotBecomeAnAppliedColor(_:) started.
+◇ Test translationPreservesInterpolatedUserContentAndCanSwitchBack() started.
+◇ Test keyboardConnectionsExcludeDescendantsAndIncompatibleFamilies() started.
+◇ Test validRGBIsCanonical(_:) started.
+◇ Test translatedTemplatesNeverDropOrAddSubstitutions() started.
+Observed expanded numerical difference: paired_t=3.907985046680551e-14
+◇ Test case passing 1 argument sample → [] to oneSampleTRejectsInsufficientNonfiniteAndConstantData(_:) started.
+◇ Test case passing 1 argument sample → [1.0] to oneSampleTRejectsInsufficientNonfiniteAndConstantData(_:) started.
+◇ Test case passing 1 argument sample → [2.0, 2.0] to oneSampleTRejectsInsufficientNonfiniteAndConstantData(_:) started.
+✔ Test oldProjectsAcquireAProvenanceGraphWithoutRewritingTables() passed after 0.132 seconds.
+✔ Test sourceIdentityMustMatchItsDeclaredOutput() passed after 0.132 seconds.
+◇ Test case passing 1 argument sample → [nan, 1.0] to oneSampleTRejectsInsufficientNonfiniteAndConstantData(_:) started.
+◇ Test case passing 1 argument sample → [inf, 2.0] to oneSampleTRejectsInsufficientNonfiniteAndConstantData(_:) started.
+Observed expanded numerical difference: one_way_anova=3.5433913581073284e-09
+✔ Test graphValidationRejectsCyclesAndWrongKinds() passed after 0.139 seconds.
+Observed expanded numerical difference: one_sample_t=4.800604358479177e-13
+✔ Test malformedInputExplainsHowToRetryWithoutPublishingInternalSQL() passed after 0.139 seconds.
+◇ Test figureHeadingsStayWithTheirImages() started.
+◇ Test pdfContainsReadableResultsAndProvenance() started.
+◇ Test selectedResultExportDoesNotLeakOtherResults() started.
+◇ Test longReportsPaginateWithoutDroppingLastResultOrFooter() started.
+◇ Test figuresTravelWithPDFAndMarkdownWithoutOverwritingFiles() started.
+◇ Test emptyProjectIsAValidDocumentAndInvalidSelectionsFail() started.
+◇ Test foreignAndInvalidFiguresFailExplicitly() started.
+◇ Test case passing 1 argument alpha → 0.0 to tTestsRejectInvalidAlpha(_:) started.
+◇ Test case passing 1 argument alpha → -0.1 to tTestsRejectInvalidAlpha(_:) started.
+◇ Test case passing 1 argument alpha → 1.0 to tTestsRejectInvalidAlpha(_:) started.
+◇ Test case passing 1 argument alpha → nan to tTestsRejectInvalidAlpha(_:) started.
+◇ Test case passing 1 argument alpha → inf to tTestsRejectInvalidAlpha(_:) started.
+Observed expanded numerical difference: chi_square=1.0913936421275139e-11
+✔ Test previewCountsOnlyNewNullsAndRequiresMatchingApproval() passed after 0.144 seconds.
+✔ Test draftsAreIsolatedByProjectNodeAndInputVersion() passed after 0.144 seconds.
+✔ Test workflowCannotReuseApprovalAfterUpstreamVersionChanges() passed after 0.144 seconds.
+✔ Test failedImportIsRecoverableAndExistingExportsAreProtected() passed after 0.144 seconds.
+✔ Test identifierAndValueInjectionCannotExecuteSQL() passed after 0.144 seconds.
+✔ Test futureManifestSchemaIsRejected() passed after 0.143 seconds.
+✔ Test diagnosticKeepsReadingContextAndOmitsInternalQueries() passed after 0.143 seconds.
+✔ Test supportedFailureCategoriesHaveActionableMessages(input:) with 5 test cases passed after 0.143 seconds.
+✔ Test regionalCSVAndBOMAreAccepted() passed after 0.143 seconds.
+✔ Test copyingRejectsAnInvalidNameAndTheNodeLimitWithoutPartialInsertion() passed after 0.143 seconds.
+✔ Test duplicateExecutesIndependentlyAndPersistsNamesNotesAndSortDirection() passed after 0.144 seconds.
+◇ Test anotherWriterIsRejectedAndCleanCloseReleasesTheLease() started.
+✔ Test undoRedoPreserveGraphStatesAndNewEditsDiscardTheOldFuture() passed after 0.143 seconds.
+✔ Test invalidDetailsLeaveTheGraphUntouched() passed after 0.143 seconds.
+✔ Test copiesStayWithinTheCanvasNearItsEdges(_:) with 2 test cases passed after 0.143 seconds.
+✔ Test duplicatedCastsRequireASeparateLossReview() passed after 0.143 seconds.
+✔ Test historyIsBoundedAndCanStartFreshForAnotherProject() passed after 0.143 seconds.
+✔ Test staleOrForeignSelectionsCannotBeExported() passed after 0.143 seconds.
+✔ Test namesAndNotesKeepAppliedResultsAndDecodeOlderProjects() passed after 0.143 seconds.
+✔ Test reportBoxAndIndividualResultExcludeUnrelatedBranches() passed after 0.143 seconds.
+✔ Test wholeProjectIncludesHistoryAndCountsChartsNotYetExecuted() passed after 0.143 seconds.
+◇ Test addedValuesAreTypedAndNeverExecuteUserText() started.
+◇ Test manualCorrectionUsesSourceIdentityAfterSearchingAndSorting() started.
+◇ Test nonfinitePolicyIsVisibleAndEmptyNumericColumnsDoNotInventAverages() started.
+◇ Test userRowidColumnCannotRedirectCellEdits() started.
+◇ Test removalIsExplicitAndCannotDropEveryColumn() started.
+◇ Test modeKeepsLargeIntegerPrecisionAndBreaksTiesDeterministically() started.
+◇ Test missingPreviewAndAllReplacementMethodsPreserveTheSource() started.
+Observed expanded numerical difference: mann_whitney=1.3877787807814457e-16
+✔ Suite PerformanceTests passed after 0.147 seconds.
+✔ Test csvReportUsesExecutedAnalysesEvenWithPendingChartBranches() passed after 0.148 seconds.
+◇ Test studentDistributionAndQuantilesMatchSciPy() started.
+◇ Test constantsAndIncorrectPairLengthsFail() started.
+◇ Test nullsAndNonfiniteAreExcludedExplicitly() started.
+◇ Test descriptiveCorrelationsAndOLSMatchSciPy() started.
+◇ Test ranksUseAverageTies() started.
+◇ Test oneObservationDoesNotPretendToHaveSampleVariance() started.
+◇ Test extremeFiniteInputsRefuseOverflow() started.
+◇ Test noFiniteObservationsFails(_:) started.
+◇ Test welchMatchesIndependentReference() started.
+◇ Test case passing 1 argument input → "" to invalidRGBDoesNotBecomeAnAppliedColor(_:) started.
+◇ Test case passing 1 argument input → "#FFF" to invalidRGBDoesNotBecomeAnAppliedColor(_:) started.
+◇ Test case passing 1 argument input → "#00000000" to invalidRGBDoesNotBecomeAnAppliedColor(_:) started.
+◇ Test case passing 1 argument input → "+12345" to invalidRGBDoesNotBecomeAnAppliedColor(_:) started.
+◇ Test case passing 1 argument input → "#GG1234" to invalidRGBDoesNotBecomeAnAppliedColor(_:) started.
+◇ Test case passing 1 argument input → " #123456" to invalidRGBDoesNotBecomeAnAppliedColor(_:) started.
+◇ Test case passing 1 argument input → "１２３４５６" to invalidRGBDoesNotBecomeAnAppliedColor(_:) started.
+✔ Test failedManifestWriteLeavesNoReferencedPartialVersion() passed after 0.149 seconds.
+◇ Test case passing 1 argument input → "#256a8a" to validRGBIsCanonical(_:) started.
+◇ Test case passing 1 argument input → "256A8A" to validRGBIsCanonical(_:) started.
+◇ Test case passing 1 argument input → "#FFFFFF" to validRGBIsCanonical(_:) started.
+◇ Test case passing 1 argument input → "000000" to validRGBIsCanonical(_:) started.
+✔ Test copiesKeepInputsButNeverReuseExecutionOutputsOrApprovals() passed after 0.159 seconds.
+✔ Test csvRequiresMetricsAndIsIndependentOfTheFigureLimit() passed after 0.159 seconds.
+✔ Test actualWorkflowRunsBothBranchesAndKeepsThePortableGraph() passed after 0.160 seconds.
+✔ Test pairedTMatchesIndependentSciPyReferences() passed after 0.159 seconds.
+✔ Test allTypedTransformationsAreReproducible() passed after 0.160 seconds.
+✔ Test oneSampleTRejectsInsufficientNonfiniteAndConstantData(_:) with 5 test cases passed after 0.159 seconds.
+✔ Test pairedTRejectsUnmatchedOrDegenerateDifferences() passed after 0.157 seconds.
+✔ Test oneSampleTRejectsInvalidReferenceAndOverflow() passed after 0.157 seconds.
+✔ Test classicalANOVAMatchesIndependentSciPyReferences() passed after 0.157 seconds.
+✔ Test oneSampleTMatchesIndependentSciPyReferences() passed after 0.159 seconds.
+✔ Test mannWhitneyDirectionAndTwoSidedProbabilityRemainConsistent() passed after 0.133 seconds.
+✔ Test chiSquareRejectsMalformedNegativeEmptyMarginalAndHugeCounts() passed after 0.133 seconds.
+✔ Test mannWhitneyRejectsNonfiniteAndAllTiedSamples() passed after 0.133 seconds.
+✔ Test tTestsRejectInvalidAlpha(_:) with 5 test cases passed after 0.194 seconds.
+✔ Test independenceReturnsZeroChiSquareAndUnitProbability() passed after 0.194 seconds.
+✔ Test chiSquareMatchesUncorrectedSciPyReferencesAndSparseDiagnostics() passed after 0.194 seconds.
+✔ Test ANOVARejectsMissingGroupsNonfiniteDataAndZeroWithinVariation() passed after 0.194 seconds.
+✔ Test mannWhitneyMatchesTieCorrectedAsymptoticSciPyReferences() passed after 0.232 seconds.
+✔ Test earlierSchemaOneProjectsWithoutOptionalPresentationFieldsStillDecode() passed after 0.160 seconds.
+✔ Test largeIntegerDistinctCountsAreExactAndRemoteAndGlobPathsAreRejected() passed after 0.259 seconds.
+Observed maximum absolute numerical differences: ["student_quantile": 1.6753265441593612e-12, "student_probability": 2.6700863742235015e-13]
+Observed maximum absolute numerical differences: ["pearson": 3.845925372767128e-16, "descriptive": 7.815970093361102e-14, "ols": 2.2737367544323206e-13, "spearman": 5.551115123125783e-16]
+◇ Test case passing 1 argument values → [] to noFiniteObservationsFails(_:) started.
+◇ Test case passing 1 argument values → [nil] to noFiniteObservationsFails(_:) started.
+◇ Test case passing 1 argument values → [Optional(nan)] to noFiniteObservationsFails(_:) started.
+✔ Test contrastMatchesBlackWhiteAndRejectsInvalidInput() passed after 0.166 seconds.
+✔ Test invalidRGBDoesNotBecomeAnAppliedColor(_:) with 7 test cases passed after 0.166 seconds.
+✔ Test endToEndPortableProjectKeepsOriginalAndResults() passed after 0.266 seconds.
+✔ Test keyboardConnectionsExcludeDescendantsAndIncompatibleFamilies() passed after 0.149 seconds.
+✔ Test validRGBIsCanonical(_:) with 4 test cases passed after 0.149 seconds.
+✔ Test translatedTemplatesNeverDropOrAddSubstitutions() passed after 0.149 seconds.
+✔ Suite WorkflowExecutionTests passed after 0.268 seconds.
+✔ Suite ImportFailureTests passed after 0.268 seconds.
+✔ Test chartStylesPersistWithProjectAndHistogramUsesRequestedBins() passed after 0.167 seconds.
+✔ Test newGeneralTestsUseTheSelectedVersionAndExplicitExclusions() passed after 0.167 seconds.
+✔ Test translationPreservesInterpolatedUserContentAndCanSwitchBack() passed after 0.150 seconds.
+✔ Test anUnversionedExportDoesNotInventARelease() passed after 0.268 seconds.
+✔ Test exportsIdentifyTheirProducingVersionAndBuild(release:) with 2 test cases passed after 0.267 seconds.
+✔ Test selectedResultExportDoesNotLeakOtherResults() passed after 0.127 seconds.
+✔ Suite CastPreviewTests passed after 0.268 seconds.
+✔ Suite InspectorDraftsTests passed after 0.268 seconds.
+✔ Suite ImportDiagnosticTests passed after 0.268 seconds.
+✔ Test pdfContainsReadableResultsAndProvenance() passed after 0.127 seconds.
+✔ Suite WorkflowEditingTests passed after 0.268 seconds.
+✔ Suite WorkflowEditingAcceptanceTests passed after 0.268 seconds.
+✔ Test preCancelledImportCannotCommit() passed after 0.267 seconds.
+✔ Suite ReportSelectionTests passed after 0.268 seconds.
+✔ Test representativeDataKeepsVersionsAndSelectedExportsAfterPortableReopen() passed after 0.267 seconds.
+✔ Test emptyProjectIsAValidDocumentAndInvalidSelectionsFail() passed after 0.127 seconds.
+✔ Test foreignAndInvalidFiguresFailExplicitly() passed after 0.127 seconds.
+✔ Test addedValuesAreTypedAndNeverExecuteUserText() passed after 0.123 seconds.
+✔ Test userRowidColumnCannotRedirectCellEdits() passed after 0.123 seconds.
+✔ Test manualCorrectionUsesSourceIdentityAfterSearchingAndSorting() passed after 0.123 seconds.
+✔ Test nonfinitePolicyIsVisibleAndEmptyNumericColumnsDoNotInventAverages() passed after 0.123 seconds.
+✔ Test studentDistributionAndQuantilesMatchSciPy() passed after 0.119 seconds.
+✔ Test constantsAndIncorrectPairLengthsFail() passed after 0.119 seconds.
+✔ Test nullsAndNonfiniteAreExcludedExplicitly() passed after 0.119 seconds.
+✔ Test anotherWriterIsRejectedAndCleanCloseReleasesTheLease() passed after 0.123 seconds.
+✔ Test ranksUseAverageTies() passed after 0.119 seconds.
+✔ Test oneObservationDoesNotPretendToHaveSampleVariance() passed after 0.119 seconds.
+✔ Test descriptiveCorrelationsAndOLSMatchSciPy() passed after 0.119 seconds.
+✔ Test noFiniteObservationsFails(_:) with 3 test cases passed after 0.119 seconds.
+✔ Test extremeFiniteInputsRefuseOverflow() passed after 0.119 seconds.
+✔ Suite PersistenceFailureTests passed after 0.269 seconds.
+✔ Suite ExpandedStatisticsTests passed after 0.268 seconds.
+✔ Suite ExpandedWorkflowTests passed after 0.269 seconds.
+✔ Suite InterfacePolishTests passed after 0.268 seconds.
+✔ Suite ProjectDataTests passed after 0.269 seconds.
+✔ Suite ReportAcceptanceTests passed after 0.269 seconds.
+◇ Test failedOpenKeepsTheCurrentProjectAndReleasesTheCandidateLease() started.
+Observed maximum absolute numerical differences: ["welch": 8.348877145181177e-14]
+✔ Test welchMatchesIndependentReference() passed after 0.121 seconds.
+✔ Suite StatisticsTests passed after 0.270 seconds.
+✔ Test figuresTravelWithPDFAndMarkdownWithoutOverwritingFiles() passed after 0.132 seconds.
+✔ Test modeKeepsLargeIntegerPrecisionAndBreaksTiesDeterministically() passed after 0.132 seconds.
+✔ Test removalIsExplicitAndCannotDropEveryColumn() passed after 0.135 seconds.
+✔ Test figureHeadingsStayWithTheirImages() passed after 0.146 seconds.
+✔ Test missingPreviewAndAllReplacementMethodsPreserveTheSource() passed after 0.147 seconds.
+✔ Suite CleaningTests passed after 0.291 seconds.
+✔ Test failedOpenKeepsTheCurrentProjectAndReleasesTheCandidateLease() passed after 0.031 seconds.
+◇ Test interruptedProjectWithInconsistentMetadataIsNotSilentlyRepaired() started.
+✔ Test interruptedProjectWithInconsistentMetadataIsNotSilentlyRepaired() passed after 0.054 seconds.
+◇ Test forcedExitDuringImportKeepsThePreviousManifest() started.
+✔ Test longReportsPaginateWithoutDroppingLastResultOrFooter() passed after 0.246 seconds.
+✔ Suite PDFReportTests passed after 0.387 seconds.
+✔ Test forcedExitDuringImportKeepsThePreviousManifest() passed after 0.114 seconds.
+◇ Test forcedExitAfterTransformCommitPreservesBothPhysicalTables() started.
+✔ Test forcedExitAfterTransformCommitPreservesBothPhysicalTables() passed after 0.100 seconds.
+◇ Test forcedExitAfterAtomicSaveRecoversTheNewVersion() started.
+✔ Test forcedExitAfterAtomicSaveRecoversTheNewVersion() passed after 0.104 seconds.
+◇ Test forcedExitDuringTransactionDiscardsOnlyUncommittedWork() started.
+✔ Test forcedExitDuringTransactionDiscardsOnlyUncommittedWork() passed after 0.103 seconds.
+✔ Suite ProjectSessionTests passed after 0.777 seconds.
+✔ Test run with 90 tests in 19 suites passed after 0.779 seconds.

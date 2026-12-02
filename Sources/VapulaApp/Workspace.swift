@@ -55,11 +55,13 @@ final class Workspace {
   var workflowStepsFocusRequested = false
   var workflowPreview = true
   var workflowTab = WorkbenchTab.data
-  var workflowUndoAvailable = false
+  var workflowHistory = WorkflowHistory()
+  var workflowUndoAvailable: Bool { workflowHistory.canUndo }
+  var workflowRedoAvailable: Bool { workflowHistory.canRedo }
+  var workflowDetailsRequest: WorkflowNode?
   var workflowUnsaved = false
   var selectedDataRows: [DataRow] = []
   var editRequest: DataEditRequest?
-  @ObservationIgnored var workflowHistory: [DataWorkflow] = []
   @ObservationIgnored let engine = DataEngine()
   @ObservationIgnored private var task: Task<Void, Never>?
   var dataset: DatasetVersion? { project?.datasets.first { $0.id == datasetID } }
@@ -140,7 +142,7 @@ final class Workspace {
     resetDataPresentation()
     workflow = p.workflow ?? DataWorkflow.inferred(from: p)
     workflowNodeID = workflow.nodes.last { $0.outputDatasetID == datasetID }?.id ?? workflow.nodes.first?.id
-    workflowCharts = [:]; workflowHistory = []; workflowUndoAvailable = false
+    workflowCharts = [:]; workflowHistory = WorkflowHistory(); workflowDetailsRequest = nil
     workflowUnsaved = false; workflowTab = .data; selectedDataRows = []; workflowStepsFocusRequested = false
     workflowFitRequest += 1
     selectedSection = .workflow
@@ -180,6 +182,7 @@ final class Workspace {
       self.profiles = []
       self.selectedSection = .projects
       self.workflow = DataWorkflow(); self.workflowNodeID = nil; self.workflowCharts = [:]
+      self.workflowHistory = WorkflowHistory(); self.workflowDetailsRequest = nil
     }
   }
   func selectVersion(_ id: UUID?) {

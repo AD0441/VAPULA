@@ -1,12 +1,14 @@
 # VAPULA — Estado de los requerimientos
 
-**Corte:** 10 de noviembre de 2026, America/Santiago.
+**Corte:** 1 de diciembre de 2026, America/Santiago.
 
 **Línea base:** [REQUIREMENTS.md v1.1](REQUIREMENTS.md).
 
 **Descarga pública comprobada:** [0.1.4 preliminar](https://github.com/AD0441/VAPULA/releases/tag/v0.1.4). Los cierres de V2 y V1 conservan sus referencias a [0.1.3](https://github.com/AD0441/VAPULA/releases/tag/v0.1.3) y [0.1.1](https://github.com/AD0441/VAPULA/releases/tag/v0.1.1).
 
 **Entrega V3 publicada e instalada.** 0.1.4, build 5, con arranque comprobado desde `/Applications/VAPULA.app`. [Commit `75ada78`](https://github.com/AD0441/VAPULA/commit/75ada78231628f87a6faa85e437670f89e8ee10a) · [CI satisfactoria](https://github.com/AD0441/VAPULA/actions/runs/42828113814).
+
+**Desarrollo de 0.2 en curso.** Build local 0.2.0 (6d1) instalada en `/Applications/VAPULA.app`. Nombres/notas, duplicado, rehacer y ambos sentidos de ordenación incorporados. Pasaron 90 pruebas en 19 suites y se verificaron los 38 archivos del paquete instalado. La aceptación visual del avance está pendiente por un fallo del entorno de control. [Registro de la entrega](CRAFT-0.2-WORKFLOW.md).
 
 **Documentación/identidad revisada:** [`7caa136`](https://github.com/AD0441/VAPULA/commit/7caa1364daf87f4d4e480924c399bae8f79ea4fd), incorporando después este inventario.
 
@@ -36,15 +38,15 @@ P0/P1/P2 expresan prioridad, no aprobación de una propuesta. Los orígenes C/B/
 | Prioridad | Implementado | Parcial | Pendiente | Propuesto | Total |
 | --- | --- | --- | --- | --- | --- |
 | P0 | 51 | 9 | 0 | 0 | 60 |
-| P1 | 2 | 10 | 7 | 4 | 23 |
+| P1 | 2 | 11 | 7 | 3 | 23 |
 | P2 | 0 | 0 | 0 | 1 | 1 |
-| **Total** | **53** | **19** | **7** | **5** | **84** |
+| **Total** | **53** | **20** | **7** | **4** | **84** |
 
 Son cantidades de requisitos, con tamaños distintos; no un porcentaje de avance ni una estimación de esfuerzo. Los 9 P0 parciales señalan trabajo de consolidación pendiente.
 
 ## Evidencia disponible y sus límites
 
-- **Núcleo e integración:** 81 funciones Swift Testing en 17 suites en release. Incluyen aceptación portable, cuatro SIGKILL y dos regresiones de alcance CSV. [Salida final][tests], [registro de cierre][v3].
+- **Núcleo e integración:** 90 funciones Swift Testing en 19 suites en release. Incluyen aceptación portable, cuatro SIGKILL, regresiones de alcance CSV y nuevas comprobaciones de metadatos, duplicado, historial y ordenación. [Salida actual](evidence/test-craft-02-release.txt), [avance de 0.2](CRAFT-0.2-WORKFLOW.md). Las 81 pruebas del cierre V3 conservan su [registro fechado][v3].
 - **Estadística:** 1.356 valores escalares de referencia independientes, con definiciones y tolerancias. No equivalen a 1.356 pruebas visuales. [Validación estadística][numerical].
 - **Aplicación real:** 0.1.3 reabrió 12 cajas/2 versiones/2 resultados y exportó 1 resultado seleccionado con 8 gráficos; MD y PDF de 10 páginas muestran la versión/build reales. [Aceptación V2][v2]. El recorrido base de 31 filas sigue registrado. El lote 1 añade borradores, conversión con cuatro pérdidas/cancelación/aceptación, recuperación visible y PDF/MD selectivos sobre cuatro filas sintéticas. [Lote 1][integritystage], [registro base][native], [capturas base][screenshots]. El [lote 2][usability] añade navegación, ES/EN, diagnóstico HEX, ocho formas, PDF/MD y reapertura con ocho filas sintéticas. No se revisaron todas las combinaciones de métodos, estilos, idiomas y temas.
 - **Distribución:** ZIP arm64 0.1.4 descargado de la release y cotejado con el paquete probado. SHA-256, extracción limpia, firma estricta ad hoc y comparación de 38 archivos comprobados. Los dos ZIP locales conservados corresponden a 0.1.3 y 0.1.4. [Integridad 0.1.4][integrity], [notas de release][release]. No hay Developer ID/notarización ni calificación en otro Mac/macOS mínimo.
@@ -71,9 +73,9 @@ Son cantidades de requisitos, con tamaños distintos; no un porcentaje de avance
 | FLU-03 | P0 | Implementado | Validación de ciclos, clases, identidades y referencias; pruebas de fuente/salida. [Modelo][graph], [pruebas][workflowtests]. |
 | FLU-04 | P0 | Implementado | Antecesores selectivos, invalidación y ramas independientes verificadas con ejecución real del motor. [Pruebas][workflowtests]. |
 | FLU-05 | P0 | Implementado | Fases/errores por caja, compromisos previos conservados y cancelación cooperativa. Espera la consulta síncrona; no hay interrupción inmediata de DuckDB. [Ejecución][execution], [límites][limits]. |
-| FLU-06 | P0 | Implementado | Quitar/deshacer rama conserva seis versiones físicas en la revisión nativa. Deshacer restaura configuración del grafo; no borra datos ni ofrece rehacer. [Revisión][validation], [controlador][workflowui]. |
+| FLU-06 | P0 | Implementado | Quitar/deshacer rama conserva seis versiones físicas en la revisión nativa. La build de desarrollo incorpora deshacer/rehacer de configuración del grafo, con versiones físicas conservadas y regresión de historial. [Avance de 0.2](CRAFT-0.2-WORKFLOW.md). [Revisión][validation], [controlador][workflowui]. |
 | FLU-07 | P0 | Implementado | Borradores por proyecto/caja/entrada durante la sesión, indicador, descarte y guardas al ejecutar/cerrar. Ausentes y título de gráfico conservados al cambiar de caja en revisión real. No son autoguardado de formularios ante SIGKILL. [Modelo][draftmodel], [revisión][integritystage]. |
-| FLU-08 | P1 | Propuesto | Nombres/notas, duplicado, selección múltiple y rehacer requieren selección de alcance; no se presentan como disponibles. |
+| FLU-08 | P1 | Parcial | Nombres/notas persistidos, duplicado de configuración aplicada y rehacer incorporados en 0.2.0 (6d1), con pruebas de metadatos, resultados independientes y reapertura. Falta aceptación visual del avance y selección de alcance para selección múltiple. [Registro](CRAFT-0.2-WORKFLOW.md). |
 
 ## 3. Importación
 
@@ -102,7 +104,7 @@ Son cantidades de requisitos, con tamaños distintos; no un porcentaje de avance
 | EDT-01 | P0 | Implementado | Transformaciones tipadas reproducibles, constantes finitas y protección de identificadores/valores. [Pruebas][projecttests], [preparación][preparation]. |
 | EDT-02 | P0 | Implementado | Corrección, filas/columnas nuevas y retirada por identidad tras búsqueda/ordenación. Columna real `rowid` requiere renombrar; no hay pegado de matrices. [Pruebas][cleaningtests], [revisión][validation]. |
 | EDT-03 | P0 | Implementado | Conteo exacto de nuevos NULL, previos y hasta cinco ejemplos. Aceptación explícita ligada a entrada/columna/tipo/cantidad, comprobada también por el motor; cambia la entrada y exige revisar otra vez. No detecta todos los redondeos. [Pruebas][casttests], [revisión][integritystage]. |
-| EDT-04 | P1 | Parcial | Motor con ambos sentidos y agregación count/mean/sum/min/max; la preparación visible fija ascendente. La tabla sí permite ordenar su vista. [Preparación][preparation], [pruebas][projecttests]. |
+| EDT-04 | P1 | Parcial | El inspector de desarrollo ofrece ascendente/descendente y conserva la dirección guardada y sus borradores. La regresión de integración comprueba orden descendente con ausentes al final. Falta revisar el control en la ventana real. Se conserva la agregación count/mean/sum/min/max. [Registro](CRAFT-0.2-WORKFLOW.md), [preparación][preparation]. |
 | EDT-05 | P1 | Implementado | Selección nativa de columnas a conservar y adición tipada; retirar columnas se hace mediante selección, no con un comando directo de borrado. [Preparación][preparation], [edición][editing], [pruebas][cleaningtests]. |
 
 ## 6. Valores ausentes
@@ -192,7 +194,7 @@ Son cantidades de requisitos, con tamaños distintos; no un porcentaje de avance
 
 | Código | Prioridad | Estado | Cobertura real y pendiente |
 | --- | --- | --- | --- |
-| VAL-01 | P0 | Implementado | 81 funciones en 17 suites release. Recuperación, aceptación portable y regresiones de identidad y alcance CSV. [Salida][tests], [cierre V3][v3]. |
+| VAL-01 | P0 | Implementado | 90 funciones en 19 suites release. Recuperación, aceptación portable, identidad/alcance CSV y organización del flujo. [Salida actual](evidence/test-craft-02-release.txt), [registro de desarrollo](CRAFT-0.2-WORKFLOW.md), [cierre V3][v3]. |
 | VAL-02 | P0 | Implementado | Recorrido real, exportaciones abiertas y límites anotados. No sustituye GRA-05, UX-02/04 o VAL-03. [Registro][validation], [evidencia nativa][native], [PDF][pdfsample]. |
 | VAL-03 | P0 | Parcial | ZIP/suma/firma ad hoc y extracción limpia comprobados en el Mac de desarrollo, con arranque en macOS 27.3; faltan otro Mac sin desarrollo y ejecución real en macOS 14. [Integridad][integrity], [release][release]. |
 | VAL-04 | P1 | Pendiente | Developer ID y notarización no realizados. Requiere recursos/cuenta autorizados al programar ese lote. [Release][release]. |

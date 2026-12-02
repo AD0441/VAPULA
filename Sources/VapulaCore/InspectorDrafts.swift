@@ -16,6 +16,7 @@ public struct PreparationDraft: Equatable, Sendable {
   public var aggregate = Aggregate.mean
   public var selectedColumns = Set<String>(), duplicateKeys = Set<String>()
   public var rangeEnabled = false
+  public var ascending = true
   public init() {}
 }
 public struct StatisticsDraft: Equatable, Sendable {

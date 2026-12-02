@@ -56,7 +56,11 @@ public enum WorkflowTask: Codable, Equatable, Sendable {
 }
 public struct WorkflowNode: Codable, Equatable, Identifiable, Sendable {
   public var id = UUID()
+  public static let maximumNameLength = 180
+  public static let maximumNotesLength = 2_000
   public var name: String
+  public var customName: String?
+  public var notes: String?
   public var task: WorkflowTask
   public var inputs: [UUID]
   public var position: WorkflowPoint
@@ -84,7 +88,10 @@ public struct DataWorkflow: Codable, Equatable, Sendable {
     for node in nodes {
       guard node.position.x.isFinite, node.position.y.isFinite,
         abs(node.position.x) <= 100_000, abs(node.position.y) <= 100_000,
-        node.name.count <= 180, Set(node.inputs).count == node.inputs.count else { throw VapulaError.invalid("Metadatos de nodo no válidos.") }
+        node.name.count <= WorkflowNode.maximumNameLength,
+        (node.customName?.count ?? 0) <= WorkflowNode.maximumNameLength,
+        (node.notes?.count ?? 0) <= WorkflowNode.maximumNotesLength,
+        Set(node.inputs).count == node.inputs.count else { throw VapulaError.invalid("Metadatos de nodo no válidos.") }
       if case .data(let id) = node.task {
         guard datasetIDs.contains(id), node.outputDatasetID == id, node.inputs.isEmpty else { throw VapulaError.invalid("La fuente del nodo no pertenece al proyecto.") }
       } else if node.kind != .report, node.inputs.count > 1 { throw VapulaError.invalid("Este paso admite una sola entrada de datos.") }
@@ -97,6 +104,56 @@ public struct DataWorkflow: Codable, Equatable, Sendable {
       }
     }
     _ = try executionOrder()
+  }
+  /// Presentation metadata leaves the task, saved outputs and execution state intact.
+  @discardableResult
+  public mutating func updateDetails(of id: UUID, name: String, notes: String) throws -> Bool {
+    guard let index = nodes.firstIndex(where: { $0.id == id }) else {
+      throw VapulaError.invalid("No se encuentra la caja del flujo.")
+    }
+    let name = name.trimmingCharacters(in: .whitespacesAndNewlines)
+    let notes = notes.trimmingCharacters(in: .whitespacesAndNewlines)
+    guard name.count <= WorkflowNode.maximumNameLength, notes.count <= WorkflowNode.maximumNotesLength else {
+      throw VapulaError.invalid("Usa hasta 180 caracteres para el nombre y 2000 para las notas.")
+    }
+    let customName = name.isEmpty ? nil : name
+    let savedNotes = notes.isEmpty ? nil : notes
+    guard nodes[index].customName != customName || nodes[index].notes != savedNotes else { return false }
+    nodes[index].customName = customName
+    nodes[index].notes = savedNotes
+    return true
+  }
+  /// Copies applied configuration and incoming connections, with fresh output identities.
+  @discardableResult
+  public mutating func duplicate(_ id: UUID, name: String) throws -> UUID {
+    guard nodes.count < 500 else { throw VapulaError.invalid("Este flujo admite hasta 500 cajas.") }
+    guard let original = nodes.first(where: { $0.id == id }) else {
+      throw VapulaError.invalid("No se encuentra la caja del flujo.")
+    }
+    let position = try positionForCopy(near: original)
+    var copy = WorkflowNode(name: original.name, task: original.task, inputs: original.inputs, position: position)
+    // A source copy refers to the same immutable version. Other steps start pending.
+    copy.notes = original.notes
+    nodes.append(copy)
+    do {
+      try updateDetails(of: copy.id, name: name, notes: original.notes ?? "")
+    } catch {
+      nodes.removeLast()
+      throw error
+    }
+    return copy.id
+  }
+  private func positionForCopy(near original: WorkflowNode) throws -> WorkflowPoint {
+    for distance in 1...(nodes.count + 1) {
+      for direction in [1.0, -1.0] {
+        let position = WorkflowPoint(original.position.x, original.position.y + Double(distance) * 180 * direction)
+        guard abs(position.y) <= 100_000 else { continue }
+        if !nodes.contains(where: { abs($0.position.x - position.x) < 220 && abs($0.position.y - position.y) < 160 }) {
+          return position
+        }
+      }
+    }
+    throw VapulaError.invalid("No hay espacio junto a esta caja. Muévela antes de duplicar.")
   }
   public func executionOrder(through target: UUID? = nil) throws -> [UUID] {
     let byID = Dictionary(nodes.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })

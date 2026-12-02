@@ -39,6 +39,9 @@ struct ContentView: View {
       }) { request in
         ReportExportView(workspace: workspace, request: request)
       }
+      .sheet(item: $workspace.workflowDetailsRequest) { node in
+        WorkflowDetailsView(workspace: workspace, node: node)
+      }
       .sheet(item: $workspace.editRequest) { request in DataEditingView(workspace: workspace, request: request).interactiveDismissDisabled(workspace.busy) }
       .sheet(item: $workspace.evidenceFinding) { finding in
         VStack(alignment: .leading, spacing: 16) {
@@ -91,6 +94,7 @@ private struct WorkbenchHeader: View {
       Spacer(minLength: 15)
       if workspace.project != nil {
         Button(action: workspace.undoWorkflow) { Image(systemName: "arrow.uturn.backward") }.disabled(!workspace.workflowUndoAvailable || workspace.busy).help(L("Deshacer cambio del flujo")).accessibilityLabel(L("Deshacer cambio del flujo"))
+        Button(action: workspace.redoWorkflow) { Image(systemName: "arrow.uturn.forward") }.disabled(!workspace.workflowRedoAvailable || workspace.busy).help(L("Rehacer cambio del flujo")).accessibilityLabel(L("Rehacer cambio del flujo"))
         Button(action: workspace.persistWorkflow) { Image(systemName: "square.and.arrow.down") }.disabled(workspace.busy).help(L("Guardar el flujo")).accessibilityLabel(L("Guardar el flujo"))
       }
       Button(action: workspace.openProject) { Image(systemName: "folder") }.disabled(workspace.busy).help(L("Abrir proyecto · ⌘O")).accessibilityLabel(L("Abrir proyecto"))
@@ -130,7 +134,12 @@ private struct WorkbenchSidebar: View {
                   .font(.caption2).foregroundStyle(.secondary)
               }
             } icon: { Image(systemName: node.kind.symbol).foregroundStyle(node.kind.ink) }
-              .tag(node.id).id(node.id).help(node.name)
+              .tag(node.id).id(node.id).help(node.displayName)
+              .contextMenu {
+                Button(L("Nombre y notas…")) { workspace.editWorkflowDetails(node.id) }
+                Button(L("Duplicar caja")) { workspace.duplicateWorkflowNode(node.id) }
+                  .disabled(workspace.workflow.nodes.count >= 500)
+              }.disabled(workspace.busy)
           }
         }
         Section(L("Fuentes")) {

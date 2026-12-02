@@ -15,6 +15,7 @@ struct PreparationView: View {
   var initialRules: [QualityRule]? = nil
   @State private var column = ""
   @State private var action = "filter"
+  @State private var ascending = true
   @State private var comparison = Comparison.equal
   @State private var value = ""
   @State private var newName = ""
@@ -83,7 +84,11 @@ struct PreparationView: View {
             TextField(L("Constante numérica (punto decimal)"), text: $value)
           }
           if action == "sort" {
-            Text(L("Orden ascendente, ausentes al final.")).foregroundStyle(.secondary)
+            Picker(L("Sentido"), selection: $ascending) {
+              Text(L("Ascendente")).tag(true)
+              Text(L("Descendente")).tag(false)
+            }
+            Text(L("Los valores ausentes se sitúan al final.")).font(.caption).foregroundStyle(.secondary)
           }
           if action == "select" {
             ColumnChecklist(columns: dataset.columns, selected: $selectedColumns)
@@ -158,7 +163,7 @@ struct PreparationView: View {
       case .rename(let name, let output): action = "rename"; column = name; newName = output
       case .cast(let name, let type): action = "cast"; column = name; physicalType = type
       case .derive(let name, let op, let constant, let output): action = "derive"; column = name; arithmetic = op; value = String(constant); newName = output
-      case .sort(let name, _): action = "sort"; column = name
+      case .sort(let name, let direction): action = "sort"; column = name; ascending = direction
       case .aggregate(let key, let name, let function): action = "aggregate"; group = key; column = name; aggregate = function
       default: break
       }
@@ -208,6 +213,7 @@ struct PreparationView: View {
     draft.lower = lower
     draft.upper = upper
     draft.rangeEnabled = rangeEnabled
+    draft.ascending = ascending
     return draft
   }
   private func restoreDraft(_ draft: PreparationDraft) {
@@ -225,6 +231,7 @@ struct PreparationView: View {
     lower = draft.lower
     upper = draft.upper
     rangeEnabled = draft.rangeEnabled
+    ascending = draft.ascending
   }
   private func cacheDraft() {
     guard let draftBaseline, draftRevision == workspace.inspectorRevision else { return }
@@ -252,7 +259,7 @@ struct PreparationView: View {
         return
       }
       operation = .derive(column: column, operation: arithmetic, value: number, name: newName)
-    case "sort": operation = .sort(column: column, ascending: true)
+    case "sort": operation = .sort(column: column, ascending: ascending)
     case "aggregate": operation = .aggregate(group: group, column: column, function: aggregate)
     default: operation = .filter(column: column, comparison: comparison, value: value)
     }

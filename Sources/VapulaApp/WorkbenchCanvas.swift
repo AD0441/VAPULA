@@ -215,8 +215,12 @@ private struct MovableWorkflowStep<Drag: Gesture>: View {
           Button(L("Añadir \(T(kind.title).lowercased())")) { workspace.addWorkflowNode(kind, after: step.id) }
         }
         Divider()
+        Button(L("Nombre y notas…")) { workspace.editWorkflowDetails(step.id) }
+        Button(L("Duplicar caja")) { workspace.duplicateWorkflowNode(step.id) }
+          .disabled(workspace.workflow.nodes.count >= 500)
+        Divider()
         Button(L("Retirar rama"), role: .destructive) { workspace.removeWorkflowBranch(step.id) }
-      }
+      }.disabled(workspace.busy)
   }
 }
 extension WorkflowKind {

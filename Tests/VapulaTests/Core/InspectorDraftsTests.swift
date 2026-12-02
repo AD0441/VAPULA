@@ -7,7 +7,7 @@ struct InspectorDraftsTests {
     let project = UUID(), node = UUID(), version = UUID()
     let key = InspectorDraftKey(projectID: project, nodeID: node, datasetID: version)
     var store = InspectorDraftStore()
-    var preparation = PreparationDraft(); preparation.action = "derive"; preparation.value = "unfinished 1e-"
+    var preparation = PreparationDraft(); preparation.action = "derive"; preparation.value = "unfinished 1e-"; preparation.ascending = false
     var statistics = StatisticsDraft(); statistics.referenceMean = "not a number yet"
     store[key] = .preparation(preparation)
     let other = InspectorDraftKey(projectID: project, nodeID: UUID(), datasetID: version)

@@ -21,6 +21,8 @@
 
 **Versión preliminar: [VAPULA 0.1.4, para Apple Silicon](https://github.com/AD0441/VAPULA/releases/tag/v0.1.4).** Incluye diez métodos estadísticos, ocho formas de gráfico y exportación PDF/Markdown con figuras. La validación local comprende **81 pruebas optimizadas** y un recorrido real de la aplicación con datos sintéticos. Consulta [validación y cobertura](docs/VALIDATION.md), [límites efectivos](docs/LIMITATIONS.md) e [historial de cambios](CHANGELOG.md).
 
+**Desarrollo hacia 0.2 · 1 de diciembre de 2026.** El código incorpora nombres y notas por caja, duplicado de configuración, rehacer y orden ascendente/descendente. La build local 0.2.0 (6d1) pasó 90 pruebas en 19 suites. La revisión visual del avance sigue pendiente. [Referencias, decisiones y comprobación](docs/CRAFT-0.2-WORKFLOW.md).
+
 **Nuevo en 0.1.4.** Arrastre estable, foco en la lista de pasos con ⌥⌘L y exportación CSV más clara. [Cierre de V3](docs/ACCEPTANCE-V3.md).
 
 **Nuevo en 0.1.3:** informes con versión/build reales y cierre técnico del circuito de integridad V2. [Aceptación y evidencia](docs/ACCEPTANCE-V2.md).

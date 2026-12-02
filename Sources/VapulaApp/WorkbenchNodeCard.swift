@@ -60,6 +60,9 @@ struct WorkbenchNodeCard: View {
         Image(systemName: node.lastError != nil ? "exclamationmark.circle" : node.dirty ? "circle.dashed" : "checkmark.circle.fill")
           .foregroundStyle(node.lastError != nil ? Color.red : node.dirty ? WorkbenchInk.warning : WorkbenchInk.accent)
         Text(T(status))
+        if let notes = node.notes {
+          Image(systemName: "note.text").help(notes).accessibilityLabel(L("Tiene notas"))
+        }
         Spacer(minLength: 0)
         if let result { Text(L("n = \(result.validCount)")).monospacedDigit() }
         else if let version { Text(L("\(version.rowCount) filas")).monospacedDigit() }
