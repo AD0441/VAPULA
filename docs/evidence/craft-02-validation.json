@@ -69,5 +69,11 @@
     "Contents/Resources/VAPULA_VapulaApp.bundle/Contents/Resources/es.lproj/Localizable.strings": "3e096eb9be0fb7573b06b8e02e44d7333dcdc236bc2690562a569f1ede8b2d61",
     "Contents/Resources/VAPULA_VapulaCore.bundle/Contents/Info.plist": "b5b00dc95e8d0c96e462447e025cee096c552c2c72ddf48324bfc2b887587a28",
     "Contents/Resources/VAPULA_VapulaCore.bundle/Contents/Resources/Interface.en.json": "db13c3c67c3c5b97e6d0a2a639b815356e28a55304bba8fdf1a51eddbac806fd"
+  },
+  "source_commit": "b74b354f2ea535d1fae812be03198afee94220ef",
+  "ci": {
+    "id": 46792145759,
+    "url": "https://github.com/AD0441/VAPULA/actions/runs/46792145759",
+    "conclusion": "success"
   }
 }

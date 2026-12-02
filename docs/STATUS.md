@@ -6,9 +6,9 @@
 
 **Descarga pública comprobada:** [0.1.4 preliminar](https://github.com/AD0441/VAPULA/releases/tag/v0.1.4). Los cierres de V2 y V1 conservan sus referencias a [0.1.3](https://github.com/AD0441/VAPULA/releases/tag/v0.1.3) y [0.1.1](https://github.com/AD0441/VAPULA/releases/tag/v0.1.1).
 
-**Entrega V3 publicada e instalada.** 0.1.4, build 5, con arranque comprobado desde `/Applications/VAPULA.app`. [Commit `75ada78`](https://github.com/AD0441/VAPULA/commit/75ada78231628f87a6faa85e437670f89e8ee10a) · [CI satisfactoria](https://github.com/AD0441/VAPULA/actions/runs/42828113814).
+**Cierre V3 del 10 de noviembre de 2026.** La 0.1.4, build 5, se publicó y su arranque instalado se comprobó en ese corte. [Commit `75ada78`](https://github.com/AD0441/VAPULA/commit/75ada78231628f87a6faa85e437670f89e8ee10a) · [CI satisfactoria](https://github.com/AD0441/VAPULA/actions/runs/42828113814).
 
-**Desarrollo de 0.2 en curso.** Build local 0.2.0 (6d2) instalada en `/Applications/VAPULA.app`. Nombres/notas, duplicado, rehacer y ambos sentidos de ordenación incorporados. Pasaron 90 pruebas en 19 suites y se verificaron los 38 archivos del paquete instalado. La aceptación visual del avance está pendiente por un fallo del entorno de control. [Registro de la entrega](CRAFT-0.2-WORKFLOW.md).
+**Desarrollo de 0.2 en curso.** Build local 0.2.0 (6d2) instalada en `/Applications/VAPULA.app`. Nombres/notas, duplicado, rehacer y ambos sentidos de ordenación incorporados. Pasaron 90 pruebas en 19 suites y se verificaron los 38 archivos del paquete instalado. La [CI del avance](https://github.com/AD0441/VAPULA/actions/runs/46792145759) pasó sobre `b74b354`. La aceptación visual del avance está pendiente por un fallo del entorno de control. [Registro de la entrega](CRAFT-0.2-WORKFLOW.md).
 
 **Documentación/identidad revisada:** [`7caa136`](https://github.com/AD0441/VAPULA/commit/7caa1364daf87f4d4e480924c399bae8f79ea4fd), incorporando después este inventario.
 
@@ -224,7 +224,7 @@ Son cantidades de requisitos, con tamaños distintos; no un porcentaje de avance
 | 1. Integridad y decisiones visibles — entregado | PRY-05, IMP-04, EDT-03, FLU-07, INF-04 | Implementado y comprobado dentro del [alcance del lote 1](INTEGRITY-STAGE.md). Continúa el lote 2. |
 | 2. Terminar de pulir el uso real — entrega preliminar y calificaciones abiertas | UX-01 a UX-05, GRA-02, GRA-05, SEG-01, VAL-03 | Entregadas navegación, traducción de interfaz, HEX y figuras PDF; [evidencia][usability]. Quedan VoiceOver, matriz visual, informes por idioma, desconexión física y otro Mac. |
 | 3. Trabajo diario y entrega | DAT-04/05, EDT-04, CAL-03/04, EST-08, INF-05, PUB-03 | Metadatos y comparación, orden descendente visible, evidencia revisable, orientación y perfiles en ambos informes; enlaces coherentes. |
-| 4. Medir antes de ampliar | PRY-06, REN-02/03, UX-06 | Coste de versiones, medidas repetibles y tropiezos de usuarios; decidir después FLU-08 y EXT-01 a EXT-04. |
+| 4. Medir antes de ampliar | PRY-06, REN-02/03, UX-06 | Coste de versiones, medidas repetibles y tropiezos de usuarios; completar la selección de alcance de FLU-08 y decidir EXT-01 a EXT-04. |
 
 El autor autorizó continuar con la siguiente etapa el 2 de noviembre; se entregó el lote 1. El autor autorizó el lote 2 a continuación. Su entrega preliminar no cierra las calificaciones externas ni la matriz completa; los lotes siguientes y las ampliaciones conservan su alcance pendiente. No se abren issues automáticamente por actualizar la matriz.
 

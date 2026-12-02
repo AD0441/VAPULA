@@ -25,6 +25,7 @@ Orange Canvas distribuye su código bajo GPLv3 y Warp declara MIT para WarpCore/
 
 ## Comprobación
 
+- La [CI del código](https://github.com/AD0441/VAPULA/actions/runs/46792145759) pasó las pruebas optimizadas, la construcción de la app y la verificación de firma/dependencias sobre el commit `b74b354`.
 - Pasaron 90 funciones Swift Testing en 19 suites, con configuración release. La ejecución incluye recuperación con cuatro SIGKILL, las referencias estadísticas anteriores y nueve funciones nuevas para esta entrega. [Salida](evidence/test-craft-02-release.txt).
 - La aceptación de integración contrastó solicitudes de histograma con variable Y residual y de dispersión con el motor, y creó una ordenación descendente con ausentes al final, duplicó un análisis con resultados independientes y reabrió nombres/notas sin alterar el CSV original.
 - Se verificaron firma ad hoc y coincidencia de los 38 archivos de la build instalada en `/Applications/VAPULA.app`, con versión 0.2.0 y build 6d2. [Registro técnico](evidence/craft-02-validation.json).
