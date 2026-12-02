@@ -8,7 +8,7 @@
 
 **Cierre V3 del 10 de noviembre de 2026.** La 0.1.4, build 5, se publicó y su arranque instalado se comprobó en ese corte. [Commit `75ada78`](https://github.com/AD0441/VAPULA/commit/75ada78231628f87a6faa85e437670f89e8ee10a) · [CI satisfactoria](https://github.com/AD0441/VAPULA/actions/runs/42828113814).
 
-**Desarrollo de 0.2 en curso.** Build local 0.2.0 (6d2) instalada en `/Applications/VAPULA.app`. Nombres/notas, duplicado, rehacer y ambos sentidos de ordenación incorporados. Pasaron 90 pruebas en 19 suites y se verificaron los 38 archivos del paquete instalado. La [CI del avance](https://github.com/AD0441/VAPULA/actions/runs/46792145759) pasó sobre `b74b354`. El autor confirmó el funcionamiento de nombres/notas, duplicado y deshacer/rehacer tras abrir 6d2. La revisión nativa de la ordenación sigue pendiente. [Registro de la entrega](CRAFT-0.2-WORKFLOW.md).
+**Desarrollo de 0.2 en curso.** Build local 0.2.0 (6d2) instalada en `/Applications/VAPULA.app`. Nombres/notas, duplicado, rehacer y ambos sentidos de ordenación incorporados. Pasaron 90 pruebas en 19 suites y se verificaron los 38 archivos del paquete instalado. La [CI del avance](https://github.com/AD0441/VAPULA/actions/runs/46792145759) pasó sobre `b74b354`. El autor confirmó el funcionamiento de nombres/notas, duplicado y deshacer/rehacer tras abrir 6d2. El autor confirmó también el control de ordenación ascendente/descendente en esa build. [Registro de la entrega](CRAFT-0.2-WORKFLOW.md).
 
 **Documentación/identidad revisada:** [`7caa136`](https://github.com/AD0441/VAPULA/commit/7caa1364daf87f4d4e480924c399bae8f79ea4fd), incorporando después este inventario.
 
@@ -38,9 +38,9 @@ P0/P1/P2 expresan prioridad, no aprobación de una propuesta. Los orígenes C/B/
 | Prioridad | Implementado | Parcial | Pendiente | Propuesto | Total |
 | --- | --- | --- | --- | --- | --- |
 | P0 | 51 | 9 | 0 | 0 | 60 |
-| P1 | 2 | 11 | 7 | 3 | 23 |
+| P1 | 3 | 10 | 7 | 3 | 23 |
 | P2 | 0 | 0 | 0 | 1 | 1 |
-| **Total** | **53** | **20** | **7** | **4** | **84** |
+| **Total** | **54** | **19** | **7** | **4** | **84** |
 
 Son cantidades de requisitos, con tamaños distintos; no un porcentaje de avance ni una estimación de esfuerzo. Los 9 P0 parciales señalan trabajo de consolidación pendiente.
 
@@ -104,7 +104,7 @@ Son cantidades de requisitos, con tamaños distintos; no un porcentaje de avance
 | EDT-01 | P0 | Implementado | Transformaciones tipadas reproducibles, constantes finitas y protección de identificadores/valores. [Pruebas][projecttests], [preparación][preparation]. |
 | EDT-02 | P0 | Implementado | Corrección, filas/columnas nuevas y retirada por identidad tras búsqueda/ordenación. Columna real `rowid` requiere renombrar; no hay pegado de matrices. [Pruebas][cleaningtests], [revisión][validation]. |
 | EDT-03 | P0 | Implementado | Conteo exacto de nuevos NULL, previos y hasta cinco ejemplos. Aceptación explícita ligada a entrada/columna/tipo/cantidad, comprobada también por el motor; cambia la entrada y exige revisar otra vez. No detecta todos los redondeos. [Pruebas][casttests], [revisión][integritystage]. |
-| EDT-04 | P1 | Parcial | El inspector de desarrollo ofrece ascendente/descendente y conserva la dirección guardada y sus borradores. La regresión de integración comprueba orden descendente con ausentes al final. Falta revisar el control en la ventana real. Se conserva la agregación count/mean/sum/min/max. [Registro](CRAFT-0.2-WORKFLOW.md), [preparación][preparation]. |
+| EDT-04 | P1 | Implementado | El inspector ofrece ascendente/descendente y conserva la dirección guardada y sus borradores. La regresión de integración comprueba orden descendente con ausentes al final. El autor confirmó el control de ordenación en 6d2. La preparación dispone de agregación count/mean/sum/min/max. [Registro](CRAFT-0.2-WORKFLOW.md), [preparación][preparation]. |
 | EDT-05 | P1 | Implementado | Selección nativa de columnas a conservar y adición tipada; retirar columnas se hace mediante selección, no con un comando directo de borrado. [Preparación][preparation], [edición][editing], [pruebas][cleaningtests]. |
 
 ## 6. Valores ausentes

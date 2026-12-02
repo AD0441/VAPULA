@@ -31,10 +31,10 @@ Orange Canvas distribuye su código bajo GPLv3 y Warp declara MIT para WarpCore/
 - Se verificaron firma ad hoc y coincidencia de los 38 archivos de la build instalada en `/Applications/VAPULA.app`, con versión 0.2.0 y build 6d2. [Registro técnico](evidence/craft-02-validation.json).
 - El primer paquete generado en el Escritorio recibió atributos FinderInfo de la carpeta sincronizada. Se preparó una copia sin esos atributos fuera del Escritorio, se verificó y se instaló.
 - La build 6d2 se inició desde Aplicaciones y abrió el proyecto sintético, con su reserva de escritura y base de datos observadas.
-- El autor respondió «funciona» tras abrir 6d2 y recibir el recorrido de nombres/notas, duplicado y deshacer/rehacer. Se registra su confirmación funcional para esas acciones.
+- El autor respondió «funciona» tras abrir 6d2 y recibir el recorrido de nombres/notas, duplicado y deshacer/rehacer. Después de identificar como pendiente el control de ordenación ascendente/descendente, respondió «funcioa». Se registran ambas confirmaciones funcionales con su contexto.
 - La herramienta visual encontró un fallo al preparar su sandbox por una raíz de trabajo enlazada. La comprobación de las acciones anteriores se basa en la prueba manual del autor.
 
-FLU-08 conserva el estado parcial por la selección múltiple pendiente de alcance. EDT-04 conserva el estado parcial por la revisión nativa del control de ordenación pendiente. El registro de desarrollo complementa los cierres fechados de las releases anteriores.
+FLU-08 conserva el estado parcial por la selección múltiple pendiente de alcance. EDT-04 se registra como implementado tras la confirmación del control de ordenación, junto a las pruebas de integración y la agregación disponible. El registro de desarrollo complementa los cierres fechados de las releases anteriores.
 
 ## Alcance pendiente
 

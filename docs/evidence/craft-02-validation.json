@@ -13,7 +13,7 @@
     "passed": true
   },
   "native_review": {
-    "status": "author_confirmed_requested_workflow_actions",
+    "status": "author_confirmed_increment_actions",
     "process_launch_verified": true,
     "synthetic_project_open_verified": true,
     "previous_build_runtime": {
@@ -37,9 +37,17 @@
       "status": "blocked",
       "reason": "The computer-use kernel cannot prepare its sandbox because a configured workspace root is a symlink."
     },
-    "remaining_increment_checks": [
-      "native_sort_direction_control_review"
-    ]
+    "remaining_increment_checks": [],
+    "sort_direction_confirmation": {
+      "date": "2026-12-01",
+      "build": "6d2",
+      "message": "funcioa",
+      "context": "In reply to the remaining manual review of the ascending/descending sort control.",
+      "scope": [
+        "native_ascending_descending_sort_control"
+      ],
+      "evidence_type": "author_functional_confirmation"
+    }
   },
   "signature": "ad-hoc",
   "signature_verified": true,
