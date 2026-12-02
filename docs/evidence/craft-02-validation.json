@@ -13,15 +13,33 @@
     "passed": true
   },
   "native_review": {
-    "status": "pending",
-    "reason": "Computer-use kernel cannot prepare its sandbox because a configured workspace root is a symlink. Author review of 6d1 requested. Final 6d2 is installed for the next launch.",
-    "process_launch_verified": false,
-    "synthetic_project_open_verified": false,
+    "status": "author_confirmed_requested_workflow_actions",
+    "process_launch_verified": true,
+    "synthetic_project_open_verified": true,
     "previous_build_runtime": {
       "build": "6d1",
       "process_launch_verified": true,
       "synthetic_project_open_verified": true
-    }
+    },
+    "author_confirmation": {
+      "date": "2026-12-01",
+      "build": "6d2",
+      "message": "funciona",
+      "context": "After reopening the installed build with the synthetic project and receiving the names/notes, duplication and undo/redo review steps.",
+      "scope": [
+        "node_names_and_notes",
+        "node_duplication",
+        "undo_and_redo"
+      ],
+      "evidence_type": "author_functional_confirmation"
+    },
+    "automated_review": {
+      "status": "blocked",
+      "reason": "The computer-use kernel cannot prepare its sandbox because a configured workspace root is a symlink."
+    },
+    "remaining_increment_checks": [
+      "native_sort_direction_control_review"
+    ]
   },
   "signature": "ad-hoc",
   "signature_verified": true,

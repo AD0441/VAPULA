@@ -8,7 +8,7 @@
 
 **Cierre V3 del 10 de noviembre de 2026.** La 0.1.4, build 5, se publicó y su arranque instalado se comprobó en ese corte. [Commit `75ada78`](https://github.com/AD0441/VAPULA/commit/75ada78231628f87a6faa85e437670f89e8ee10a) · [CI satisfactoria](https://github.com/AD0441/VAPULA/actions/runs/42828113814).
 
-**Desarrollo de 0.2 en curso.** Build local 0.2.0 (6d2) instalada en `/Applications/VAPULA.app`. Nombres/notas, duplicado, rehacer y ambos sentidos de ordenación incorporados. Pasaron 90 pruebas en 19 suites y se verificaron los 38 archivos del paquete instalado. La [CI del avance](https://github.com/AD0441/VAPULA/actions/runs/46792145759) pasó sobre `b74b354`. La aceptación visual del avance está pendiente por un fallo del entorno de control. [Registro de la entrega](CRAFT-0.2-WORKFLOW.md).
+**Desarrollo de 0.2 en curso.** Build local 0.2.0 (6d2) instalada en `/Applications/VAPULA.app`. Nombres/notas, duplicado, rehacer y ambos sentidos de ordenación incorporados. Pasaron 90 pruebas en 19 suites y se verificaron los 38 archivos del paquete instalado. La [CI del avance](https://github.com/AD0441/VAPULA/actions/runs/46792145759) pasó sobre `b74b354`. El autor confirmó el funcionamiento de nombres/notas, duplicado y deshacer/rehacer tras abrir 6d2. La revisión nativa de la ordenación sigue pendiente. [Registro de la entrega](CRAFT-0.2-WORKFLOW.md).
 
 **Documentación/identidad revisada:** [`7caa136`](https://github.com/AD0441/VAPULA/commit/7caa1364daf87f4d4e480924c399bae8f79ea4fd), incorporando después este inventario.
 
@@ -75,7 +75,7 @@ Son cantidades de requisitos, con tamaños distintos; no un porcentaje de avance
 | FLU-05 | P0 | Implementado | Fases/errores por caja, compromisos previos conservados y cancelación cooperativa. Espera la consulta síncrona; no hay interrupción inmediata de DuckDB. [Ejecución][execution], [límites][limits]. |
 | FLU-06 | P0 | Implementado | Quitar/deshacer rama conserva seis versiones físicas en la revisión nativa. La build de desarrollo incorpora deshacer/rehacer de configuración del grafo, con versiones físicas conservadas y regresión de historial. [Avance de 0.2](CRAFT-0.2-WORKFLOW.md). [Revisión][validation], [controlador][workflowui]. |
 | FLU-07 | P0 | Implementado | Borradores por proyecto/caja/entrada durante la sesión, indicador, descarte y guardas al ejecutar/cerrar. Ausentes y título de gráfico conservados al cambiar de caja en revisión real. No son autoguardado de formularios ante SIGKILL. [Modelo][draftmodel], [revisión][integritystage]. |
-| FLU-08 | P1 | Parcial | Nombres/notas persistidos, duplicado de configuración aplicada y rehacer incorporados en 0.2.0 (6d2), con pruebas de metadatos, resultados independientes y reapertura. Falta aceptación visual del avance y selección de alcance para selección múltiple. [Registro](CRAFT-0.2-WORKFLOW.md). |
+| FLU-08 | P1 | Parcial | Nombres/notas persistidos, duplicado de configuración aplicada y rehacer incorporados en 0.2.0 (6d2), con pruebas de metadatos, resultados independientes y reapertura. El autor confirmó el funcionamiento de las acciones de nombres/notas, duplicado y deshacer/rehacer en 6d2. Queda por seleccionar el alcance de la selección múltiple. [Registro](CRAFT-0.2-WORKFLOW.md). |
 
 ## 3. Importación
 

@@ -30,9 +30,11 @@ Orange Canvas distribuye su código bajo GPLv3 y Warp declara MIT para WarpCore/
 - La aceptación de integración contrastó solicitudes de histograma con variable Y residual y de dispersión con el motor, y creó una ordenación descendente con ausentes al final, duplicó un análisis con resultados independientes y reabrió nombres/notas sin alterar el CSV original.
 - Se verificaron firma ad hoc y coincidencia de los 38 archivos de la build instalada en `/Applications/VAPULA.app`, con versión 0.2.0 y build 6d2. [Registro técnico](evidence/craft-02-validation.json).
 - El primer paquete generado en el Escritorio recibió atributos FinderInfo de la carpeta sincronizada. Se preparó una copia sin esos atributos fuera del Escritorio, se verificó y se instaló.
-- El proceso 6d1 se inició y abrió el proyecto sintético, con su reserva de escritura y base de datos observadas. El ajuste 6d2 quedó instalado para el siguiente arranque. La herramienta visual falló al preparar su sandbox por una raíz de trabajo enlazada. La revisión de ventanas, controles y atajos quedó pendiente y se solicitó al autor.
+- La build 6d2 se inició desde Aplicaciones y abrió el proyecto sintético, con su reserva de escritura y base de datos observadas.
+- El autor respondió «funciona» tras abrir 6d2 y recibir el recorrido de nombres/notas, duplicado y deshacer/rehacer. Se registra su confirmación funcional para esas acciones.
+- La herramienta visual encontró un fallo al preparar su sandbox por una raíz de trabajo enlazada. La comprobación de las acciones anteriores se basa en la prueba manual del autor.
 
-La comprobación visual pendiente mantiene FLU-08 y EDT-04 como parciales. El registro de desarrollo complementa los cierres fechados de las releases anteriores.
+FLU-08 conserva el estado parcial por la selección múltiple pendiente de alcance. EDT-04 conserva el estado parcial por la revisión nativa del control de ordenación pendiente. El registro de desarrollo complementa los cierres fechados de las releases anteriores.
 
 ## Alcance pendiente
 
