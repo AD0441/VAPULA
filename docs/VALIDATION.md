@@ -1,6 +1,6 @@
 # Validation — local expanded build
 
-**1 December 2026 · 0.2.0 development (6d1).** The [workflow increment](CRAFT-0.2-WORKFLOW.md) records 90 release tests in 19 suites, source references, a verified installed bundle and pending native visual acceptance. The latest public release remains identified in STATUS.md.
+**1 December 2026 · 0.2.0 development (6d2).** The [workflow increment](CRAFT-0.2-WORKFLOW.md) records 90 release tests in 19 suites, source references, a verified installed bundle and pending native visual acceptance. The latest public release remains identified in STATUS.md.
 
 **10 November 2026 · 0.1.4.** [V3 acceptance](ACCEPTANCE-V3.md) records 81 release tests, native keyboard and report checks, and the author’s drag confirmation.
 

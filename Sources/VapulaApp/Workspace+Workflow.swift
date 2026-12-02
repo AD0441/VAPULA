@@ -77,10 +77,9 @@ extension Workspace {
     workflow = document
     workflowUnsaved = true
     workflowCharts = workflowCharts.filter { id, output in
-      workflow.nodes.contains { node in
-        node.id == id && !node.dirty && node.task == .chart(output.request)
-          && workflowInput(node)?.id == output.datasetID
-      }
+      guard let node = workflow.nodes.first(where: { $0.id == id }), !node.dirty,
+        case .chart(let request?) = node.task else { return false }
+      return request.normalized() == output.request && workflowInput(node)?.id == output.datasetID
     }
     inspectorRevision += 1
     workflowConnection = nil

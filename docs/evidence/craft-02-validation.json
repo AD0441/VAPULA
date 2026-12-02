@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "timezone": "America/Santiago",
   "version": "0.2.0",
-  "build": "6d1",
+  "build": "6d2",
   "channel": "development",
   "architecture": "arm64",
   "toolchain": "Apple Swift 6.4.2",
@@ -14,21 +14,26 @@
   },
   "native_review": {
     "status": "pending",
-    "reason": "Computer-use kernel cannot prepare its sandbox because a configured workspace root is a symlink. Author review requested.",
-    "process_launch_verified": true,
-    "synthetic_project_open_verified": true
+    "reason": "Computer-use kernel cannot prepare its sandbox because a configured workspace root is a symlink. Author review of 6d1 requested. Final 6d2 is installed for the next launch.",
+    "process_launch_verified": false,
+    "synthetic_project_open_verified": false,
+    "previous_build_runtime": {
+      "build": "6d1",
+      "process_launch_verified": true,
+      "synthetic_project_open_verified": true
+    }
   },
   "signature": "ad-hoc",
   "signature_verified": true,
   "installed_bundle": "/Applications/VAPULA.app",
   "bundle_file_count": 38,
-  "executable_sha256": "31184c058573c0479194c3c00fd7d31f93e698e5d07ac3b85fe62a8518976efd",
+  "executable_sha256": "f6476df20529e763dac50f5167065ef0d80a12dd727a3567dd1c38ad2d9082fe",
   "all_installed_files_match_tested_bundle": true,
   "packaging": "Prepared a copy without Finder metadata outside the Desktop sync directory before verifying and installing.",
   "files": {
-    "Contents/Info.plist": "ba9a80b245084394191e5e6a0f3f90e2e86d607e1d0570bb81dfc9840d633615",
+    "Contents/Info.plist": "07d7a010da58985baa4775bf206077baa29bbb3622f84b8a90cc83f49df5777d",
     "Contents/_CodeSignature/CodeResources": "340902e0cdc77914280d26e04daafdfbe2fff938f3e14cce1a13e8774f44ef85",
-    "Contents/MacOS/VAPULA": "31184c058573c0479194c3c00fd7d31f93e698e5d07ac3b85fe62a8518976efd",
+    "Contents/MacOS/VAPULA": "f6476df20529e763dac50f5167065ef0d80a12dd727a3567dd1c38ad2d9082fe",
     "Contents/Resources/LICENSE": "cac2de849184b75dc214f18f3d931765047f6dc6612480bc5fa2ca16fc0d18c1",
     "Contents/Resources/AppIcon.icns": "872a49d57a469f28a0f9822e6a34795664dbf8591a13d587ec35aa70e14e94e7",
     "Contents/Resources/THIRD_PARTY_NOTICES.md": "e9af5b71a1173969339e5dcceb83ee3da74ee9231ddeeda57ecf08dda9d89b70",

@@ -29,6 +29,12 @@ public struct WorkflowChart: Codable, Equatable, Sendable {
   public init(x: String, y: String = "", style: ChartConfiguration = ChartConfiguration()) {
     self.x = x; self.y = y; self.style = style
   }
+  public func normalized() -> Self {
+    var request = self
+    request.style = style.normalized()
+    if ![ChartKind.scatter, .line, .area].contains(request.style.kind) { request.y = "" }
+    return request
+  }
 }
 public enum WorkflowTask: Codable, Equatable, Sendable {
   case data(UUID)

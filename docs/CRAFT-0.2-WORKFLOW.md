@@ -26,10 +26,10 @@ Orange Canvas distribuye su código bajo GPLv3 y Warp declara MIT para WarpCore/
 ## Comprobación
 
 - Pasaron 90 funciones Swift Testing en 19 suites, con configuración release. La ejecución incluye recuperación con cuatro SIGKILL, las referencias estadísticas anteriores y nueve funciones nuevas para esta entrega. [Salida](evidence/test-craft-02-release.txt).
-- La aceptación de integración creó una ordenación descendente con ausentes al final, duplicó un análisis con resultados independientes y reabrió nombres/notas sin alterar el CSV original.
-- Se verificaron firma ad hoc y coincidencia de los 38 archivos de la build instalada en `/Applications/VAPULA.app`, con versión 0.2.0 y build 6d1. [Registro técnico](evidence/craft-02-validation.json).
+- La aceptación de integración contrastó solicitudes de histograma con variable Y residual y de dispersión con el motor, y creó una ordenación descendente con ausentes al final, duplicó un análisis con resultados independientes y reabrió nombres/notas sin alterar el CSV original.
+- Se verificaron firma ad hoc y coincidencia de los 38 archivos de la build instalada en `/Applications/VAPULA.app`, con versión 0.2.0 y build 6d2. [Registro técnico](evidence/craft-02-validation.json).
 - El primer paquete generado en el Escritorio recibió atributos FinderInfo de la carpeta sincronizada. Se preparó una copia sin esos atributos fuera del Escritorio, se verificó y se instaló.
-- El proceso se inició y abrió el proyecto sintético, con su reserva de escritura y base de datos observadas. La herramienta visual falló al preparar su sandbox por una raíz de trabajo enlazada. La revisión de ventanas, controles y atajos quedó pendiente y se solicitó al autor.
+- El proceso 6d1 se inició y abrió el proyecto sintético, con su reserva de escritura y base de datos observadas. El ajuste 6d2 quedó instalado para el siguiente arranque. La herramienta visual falló al preparar su sandbox por una raíz de trabajo enlazada. La revisión de ventanas, controles y atajos quedó pendiente y se solicitó al autor.
 
 La comprobación visual pendiente mantiene FLU-08 y EDT-04 como parciales. El registro de desarrollo complementa los cierres fechados de las releases anteriores.
 

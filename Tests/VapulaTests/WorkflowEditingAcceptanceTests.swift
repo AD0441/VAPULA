@@ -15,6 +15,16 @@ struct WorkflowEditingAcceptanceTests {
     let sourceBytes = Data("id,x\n1,2\n2,8\n3,4\n4,\n".utf8)
     try sourceBytes.write(to: csv)
     let version = try await engine.importFile(csv, options: ImportOptions())
+    var chartStyle = ChartConfiguration()
+    chartStyle.binCount = 2
+    let histogram = WorkflowChart(x: "x", y: "id", style: chartStyle)
+    let chartOutput = try await engine.workflowChart(datasetID: version.id, request: histogram)
+    #expect(chartOutput.request == histogram.normalized())
+    #expect(chartOutput.request.y.isEmpty && chartOutput.request.style.binCount == 5)
+    chartStyle.kind = .scatter
+    let scatter = WorkflowChart(x: "x", y: "id", style: chartStyle)
+    let scatterOutput = try await engine.workflowChart(datasetID: version.id, request: scatter)
+    #expect(scatterOutput.request == scatter.normalized() && scatterOutput.request.y == "id")
     let source = WorkflowNode(name: "Fuente", task: .data(version.id), position: WorkflowPoint(100, 100))
     let sort = WorkflowNode(name: "Ordenar", task: .prepare(.sort(column: "x", ascending: false)), inputs: [source.id], position: WorkflowPoint(335, 100))
     let analysis = WorkflowNode(name: "Descriptiva", task: .analyze(AnalysisSpecification(method: .descriptive, x: "x")), inputs: [sort.id], position: WorkflowPoint(570, 100))

@@ -87,13 +87,13 @@ extension DataEngine {
   public func workflowChart(datasetID: UUID, request: WorkflowChart) throws -> WorkflowChartOutput {
     let v = try version(datasetID)
     guard let column = v.columns.first(where: { $0.name == request.x }) else { throw VapulaError.invalid("Elige una variable X del conjunto de entrada.") }
-    var request = request; request.style = request.style.normalized()
+    let request = request.normalized()
     let paired = [.scatter, .line, .area].contains(request.style.kind)
     if paired {
       guard column.isNumeric, v.columns.contains(where: { $0.name == request.y && $0.isNumeric }) else {
         throw VapulaError.invalid("Este gráfico necesita dos variables numéricas.")
       }
-    } else { request.y = "" }
+    }
     if [.histogram, .boxplot].contains(request.style.kind), !column.isNumeric { throw VapulaError.invalid("El histograma y el boxplot necesitan una variable numérica.") }
     let profile = try profile(datasetID: datasetID).first { $0.column.name == request.x }
     let frequencies = try frequencies(datasetID: datasetID, column: request.x)
