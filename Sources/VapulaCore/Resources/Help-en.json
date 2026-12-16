@@ -1,0 +1,1354 @@
+{
+  "language": "en",
+  "title": "VAPULA Help",
+  "groups": [
+    {
+      "id": "start",
+      "title": "Getting started"
+    },
+    {
+      "id": "tasks",
+      "title": "How to use VAPULA"
+    },
+    {
+      "id": "terms",
+      "title": "Glossary"
+    },
+    {
+      "id": "support",
+      "title": "Troubleshooting"
+    },
+    {
+      "id": "data",
+      "title": "Data and requirements"
+    }
+  ],
+  "topics": [
+    {
+      "id": "first-result",
+      "group": "start",
+      "title": "Get your first result",
+      "summary": "Import six synthetic observations and calculate a mean. No project knowledge or coding is required.",
+      "sections": [
+        {
+          "id": "purpose",
+          "title": "What VAPULA does",
+          "paragraphs": [
+            "VAPULA lets you import tables, review issues, prepare data versions, run statistical tests, and create charts and reports. The box workflow shows how each output was produced. All calculations run on your Mac.",
+            "Open this guide from the macOS Help menu → “{{Ayuda de VAPULA}}” (⌘?). The header’s ? button opens Getting started; the inspector’s ? button opens the current task. Use “{{Buscar en la ayuda}}” (⌘F) or “{{Glosario}}” to find terms. The system menu may be named Ayuda when macOS uses Spanish. Enter a term and press Return to open the first match, or select another topic from the list. “{{En esta página}}” expands the sections of longer pages.",
+            "This is a 0.2 development release. The documented features are available; Data and requirements describes limits and outstanding qualification."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "example",
+          "title": "Example: six rows, one missing value",
+          "paragraphs": [
+            "Choose “{{Guardar datos de ejemplo…}}” and select an easy-to-find folder, such as Documents. The CSV uses comma-separated fields and a decimal point; x is empty for id=3. The numbers have no physical units."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": "id,group,x,y\n1,A,2,3\n2,A,4,5\n3,A,,7\n4,B,6,9\n5,B,8,11\n6,B,10,13"
+        },
+        {
+          "id": "steps",
+          "title": "From file to result",
+          "paragraphs": [],
+          "steps": [
+            "In the main window, choose “{{Nuevo proyecto…}}” (⌘N). In “{{Crear proyecto VAPULA}}”, save a project named Primer resultado.vapula in a local folder. System dialog buttons follow the macOS language.",
+            "Choose “{{Importar datos…}}” (⌘I) and open vapula-help-example.csv from the folder you selected.",
+            "In “{{Importar datos}}”, leave “{{Delimitador}}” as “{{Automático}}”, “{{Decimal}}” as “{{Punto}}”, and “{{Cabeceras}}” on. Leave “{{Todo como texto}}” off. Choose “{{Actualizar vista previa}}” and check that there are four columns: id, group, x, y. Choose “{{Importar}}”.",
+            "Select the imported data box and choose “{{Analizar}}” in the toolbar. In “{{Inspector}}”, set “{{Prueba}}” to “{{Descriptiva}}” and “{{Variable X}}” to x. Choose “{{Ejecutar paso}}”.",
+            "Open the “{{Resultado}}” tab in the lower pane. Check 5 valid observations, 1 excluded observation, “{{Media}}” = 6, “{{Mediana}}” = 6, and “{{Desviación estándar muestral}}” ≈ 3.162278."
+          ],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "result",
+          "title": "What was saved",
+          "paragraphs": [
+            "The project now contains the imported source, its original dataset version, and the result with its settings and provenance. Completed operations are saved automatically inside Primer resultado.vapula. An external report is created only when you export it."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        }
+      ],
+      "related": [
+        {
+          "topic": "missing",
+          "section": null,
+          "title": "Fill the missing value"
+        },
+        {
+          "topic": "reports",
+          "section": null,
+          "title": "Export a report"
+        },
+        {
+          "topic": "glossary",
+          "section": "dispersion",
+          "title": "Interpret the mean and standard deviation"
+        }
+      ],
+      "offersSample": true
+    },
+    {
+      "id": "orientation",
+      "group": "start",
+      "title": "Find your way around and change language",
+      "summary": "Recognize the library, canvas, inspector, and preview pane.",
+      "sections": [
+        {
+          "id": "panes",
+          "title": "The four work areas",
+          "paragraphs": [],
+          "steps": [],
+          "bullets": [
+            "“{{Biblioteca}}” on the left contains “{{Pasos del flujo}}”, “{{Fuentes}}”, and “{{Historial}}”. Use it to select a box or an earlier dataset version.",
+            "The central canvas shows boxes and connections. The selected box determines which settings and output you see.",
+            "“{{Inspector}}” on the right configures the selected box. Its ? button opens the guide for that operation.",
+            "“{{Vista previa}}” at the bottom has “{{Datos}}”, “{{Resultado}}”, “{{Gráfico}}”, and “{{Informe}}” tabs. Select the tab that matches the output."
+          ],
+          "code": null
+        },
+        {
+          "id": "settings",
+          "title": "Change language and appearance",
+          "paragraphs": [],
+          "steps": [
+            "Open “{{Ajustes}}” using the gear button or ⌘,. Under “{{Idioma}}”, choose “{{Español}}” or “{{English}}”. Help follows the interface language without restarting.",
+            "Under “{{Apariencia}}”, choose “{{Sistema}}”, “{{Claro}}”, or “{{Oscuro}}”.",
+            "If a pane is hidden, use “{{Paneles}}”: “{{Biblioteca}}” (⌥⌘1), “{{Vista previa}}” (⌥⌘2), or “{{Inspector}}” (⌥⌘3)."
+          ],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "language",
+          "title": "Labels that retain another language",
+          "paragraphs": [
+            "This guide preserves visible labels. Conditions such as equal and types such as DOUBLE appear that way in both languages. User column, box, and file names are not translated. Some report text and technical errors may still appear in Spanish. System menus and dialogs follow the macOS language."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        }
+      ],
+      "related": [
+        {
+          "topic": "workflow",
+          "section": null,
+          "title": "Build and run a workflow"
+        },
+        {
+          "topic": "glossary",
+          "section": "workflow",
+          "title": "What a box or version means"
+        }
+      ],
+      "offersSample": false
+    },
+    {
+      "id": "import",
+      "group": "tasks",
+      "title": "Create a project and import data",
+      "summary": "Starting point: a CSV, TSV, or Parquet file and a local folder with free space.",
+      "sections": [
+        {
+          "id": "import-steps",
+          "title": "Import a table",
+          "paragraphs": [],
+          "steps": [
+            "Create a project with “{{Nuevo proyecto…}}” (⌘N), or open one with “{{Abrir proyecto…}}” (⌘O). Project packages use the .vapula extension.",
+            "Use “{{Importar datos…}}” (⌘I) and select a file. You can also drop a file onto the window while a project is open.",
+            "Review “{{Delimitador}}”, “{{Decimal}}”, “{{Cabeceras}}”, and “{{Todo como texto}}”. For a common regional CSV, use “{{Punto y coma}}” with decimal “{{Coma}}”. The date format field accepts patterns such as %d/%m/%Y for 31/12/2026. Text options do not reinterpret a Parquet schema.",
+            "Choose “{{Actualizar vista previa}}” after changing options. The preview shows up to 20 rows and detected types. Check column boundaries and numeric types.",
+            "Choose “{{Importar}}” and wait for the operation to finish. Select the imported box and open “{{Datos}}”. Choose “{{Calcular perfil completo}}” in the inspector to review the entire dataset version."
+          ],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "import-result",
+          "title": "Result and location",
+          "paragraphs": [
+            "The data is materialized in the database inside Primer resultado.vapula, or your chosen project. The source file remains unchanged, and its original path is not needed to reopen the project. A second literal copy of the original CSV is not kept in the package."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        }
+      ],
+      "related": [
+        {
+          "topic": "troubleshooting",
+          "section": "import-fails",
+          "title": "Import fails or everything appears in one column"
+        },
+        {
+          "topic": "requirements",
+          "section": null,
+          "title": "Formats and limits"
+        }
+      ],
+      "offersSample": false
+    },
+    {
+      "id": "inspect",
+      "group": "tasks",
+      "title": "Inspect and search data",
+      "summary": "Starting point: a data box or an executed preparation version.",
+      "sections": [
+        {
+          "id": "inspect-steps",
+          "title": "Inspect a version",
+          "paragraphs": [],
+          "steps": [
+            "Select the box and open “{{Datos}}”. Each page shows up to 100 rows; “{{Anterior}}” and “{{Siguiente}}” navigate through matches.",
+            "Type in “{{Buscar}}” and press Return or the magnifying-glass button. Search covers all columns in the dataset version. To see everything again, clear the field and search again.",
+            "Click a column header to sort the view. This viewing order does not create a dataset version. To keep an ordering in the workflow, use “{{Preparar}}” → “{{Ordenar}}”.",
+            "For a data box, choose “{{Calcular perfil completo}}” in the inspector; “{{Datos}}” → “{{Calcular perfil}}” is also available in the menu bar. Expand a column name to see valid, missing, distinct, center, and extreme values where applicable."
+          ],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "inspect-result",
+          "title": "Interpret what you see",
+          "paragraphs": [
+            "Pagination and search are viewing tools. They do not reduce the data used by an analysis box: create a filtered dataset version first to analyze selected rows. A profile covers the whole dataset version, not only the 100 visible rows."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        }
+      ],
+      "related": [
+        {
+          "topic": "prepare",
+          "section": null,
+          "title": "Create a filtered or sorted version"
+        },
+        {
+          "topic": "glossary",
+          "section": "profile",
+          "title": "Understand a profile"
+        }
+      ],
+      "offersSample": false
+    },
+    {
+      "id": "workflow",
+      "group": "tasks",
+      "title": "Build and run a workflow",
+      "summary": "Starting point: at least one imported data box.",
+      "sections": [
+        {
+          "id": "workflow-steps",
+          "title": "Add, connect, and run boxes",
+          "paragraphs": [],
+          "steps": [
+            "Select the box that will supply the input. Choose “{{Preparar}}”, “{{Ausentes}}”, “{{Calidad}}”, “{{Analizar}}”, or “{{Gráfico}}” in the toolbar, or use the box’s + button to choose a compatible next step.",
+            "Check the input in the inspector. “{{Cambiar entrada…}}” offers compatible boxes without dragging connections. You can also connect canvas ports. A report box accepts analysis, quality, and chart outputs; it does not take a data table directly.",
+            "Complete the settings and use the task button, such as “{{Crear versión}}”, “{{Ejecutar paso}}”, or “{{Actualizar gráfico}}”. “{{Ejecutar paso seleccionado}}” (⌘Return) runs the selected box and its dependencies; “{{Ejecutar pasos pendientes}}” (⌘R) processes pending workflow steps.",
+            "Check for “{{Resultado disponible}}” and inspect the output tab. When an input changes, its descendants need to run again. An earlier output may remain visible while a box is pending."
+          ],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "organization",
+          "title": "Organize, duplicate, and undo changes",
+          "paragraphs": [],
+          "steps": [],
+          "bullets": [
+            "Drag a box body to move it. “{{Ajustar al lienzo}}” (⌘0) fits the workflow again. “{{Pasos del flujo}}” lets you select without using the canvas; ⌥⌘↑ and ⌥⌘↓ move between steps.",
+            "“{{Flujo}}” → “{{Nombre y notas…}}” lets you enter “{{Nombre personalizado}}” and “{{Notas}}”. Choose “{{Guardar detalles}}”. An empty name restores the automatic title; names allow 180 characters and notes allow 2,000.",
+            "“{{Duplicar caja}}” (⌘D) copies applied settings, notes, and incoming connections. A duplicated source uses the same physical version. Other copies start pending and generate their own outputs. Unapplied drafts are not copied.",
+            "“{{Deshacer cambio del flujo}}” (⌘Z) and “{{Rehacer cambio del flujo}}” (⇧⌘Z) restore up to 60 graph changes during the session. They do not erase physical dataset versions or saved results. Opening or closing a project resets this undo history.",
+            "“{{Retirar rama}}” removes a box and its descendants from the workflow. Saved data and results remain in history. “{{Guardar flujo}}” (⌘S) saves graph organization; completed operations are saved automatically."
+          ],
+          "code": null
+        }
+      ],
+      "related": [
+        {
+          "topic": "troubleshooting",
+          "section": "pending",
+          "title": "A box has no input or shows an earlier output"
+        },
+        {
+          "topic": "glossary",
+          "section": "draft",
+          "title": "Drafts and versions"
+        }
+      ],
+      "offersSample": false
+    },
+    {
+      "id": "prepare",
+      "group": "tasks",
+      "title": "Filter, convert, and prepare columns",
+      "summary": "Starting point: select the data box to transform. Each operation creates a new dataset version.",
+      "sections": [
+        {
+          "id": "prepare-steps",
+          "title": "Create a transformation",
+          "paragraphs": [],
+          "steps": [
+            "Choose “{{Preparar}}” and check the input. Under “{{Operación}}”, choose a transformation; select “{{Columna}}” where needed.",
+            "Complete the fields described below. Use a decimal point in numeric parameter fields, for example 2.5.",
+            "Choose “{{Crear versión}}”. Inspect rows and columns under “{{Datos}}” and connect analyses to the new box. The input remains available in “{{Historial}}”."
+          ],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "operations",
+          "title": "Available operations",
+          "paragraphs": [],
+          "steps": [],
+          "bullets": [
+            "“{{Filtrar}}”: set “{{Condición}}” and “{{Valor}}”. The options retain these labels: equal, notEqual, greater, less, contains (text), and isNull (no Value field). Example: x greater 5 keeps x=6,8,10 from the help CSV.",
+            "“{{Seleccionar columnas}}”: check the columns to keep. To remove a column, leave it unchecked and create the version.",
+            "“{{Renombrar}}”: enter “{{Nuevo nombre}}”. Avoid empty or duplicate names.",
+            "“{{Cambiar tipo}}”: choose VARCHAR (text), DOUBLE (floating-point number), BIGINT (integer), or DATE (date). Review the new and existing NULL counts and failed examples before applying. Value loss requires confirmation; the preview does not detect every rounding change.",
+            "“{{Columna derivada}}”: select add, subtract, multiply, or divide under “{{Aritmética}}”, enter a finite numeric constant, and set “{{Nuevo nombre}}”. This combines one column with one constant; arbitrary formulas are not supported.",
+            "“{{Ordenar}}”: choose “{{Ascendente}}” or “{{Descendente}}” under “{{Sentido}}”. Missing values go last.",
+            "“{{Agrupar y agregar}}”: set “{{Agrupar por}}”, the column, and “{{Agregación}}”: count, mean, sum, minimum, or maximum. The output has one row per group rather than one row per observation."
+          ],
+          "code": null
+        }
+      ],
+      "related": [
+        {
+          "topic": "glossary",
+          "section": "types",
+          "title": "Data types and conversion"
+        },
+        {
+          "topic": "troubleshooting",
+          "section": "cast",
+          "title": "New NULLs appear after conversion"
+        }
+      ],
+      "offersSample": false
+    },
+    {
+      "id": "edit",
+      "group": "tasks",
+      "title": "Correct cells and add or remove data",
+      "summary": "Starting point: select a dataset version and open the Data tab.",
+      "sections": [
+        {
+          "id": "edit-steps",
+          "title": "Edit while preserving the source",
+          "paragraphs": [],
+          "steps": [
+            "To correct a cell, double-click it. You can also select one row and use “{{Editar}}” → “{{Corregir una celda…}}”. Set “{{Columna}}”, enter “{{Nuevo valor}}” or enable “{{Dejar como NULL}}”, and choose “{{Crear versión}}”.",
+            "To add a row, use “{{Editar}}” → “{{Añadir fila…}}”. Complete the fields. With “{{Campos vacíos como NULL}}” enabled, empty fields become missing values. Choose “{{Crear versión}}”.",
+            "To add a column, use “{{Editar}}” → “{{Añadir columna…}}”. Set “{{Nombre de columna}}” and “{{Tipo}}”. Choose “{{Inicializar como NULL}}” or provide a compatible “{{Valor inicial}}”, then create the version.",
+            "To remove rows, select them in the table—use ⌘ for nonadjacent rows—and choose “{{Editar}}” → “{{Retirar filas seleccionadas…}}”. Review the row count and choose “{{Crear versión}}”. To remove columns, use “{{Preparar}}” → “{{Seleccionar columnas}}”."
+          ],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "edit-result",
+          "title": "Check the correction",
+          "paragraphs": [
+            "The correction box and new version should show the expected value or count. Rows retain their identity within the version after searching or sorting. If a column is named rowid, rename it before editing. You can return to the input through “{{Historial}}”."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        }
+      ],
+      "related": [
+        {
+          "topic": "missing",
+          "section": null,
+          "title": "Resolve several missing values at once"
+        },
+        {
+          "topic": "glossary",
+          "section": "workflow",
+          "title": "Immutable versions"
+        }
+      ],
+      "offersSample": false
+    },
+    {
+      "id": "missing",
+      "group": "tasks",
+      "title": "Handle missing values",
+      "summary": "Starting point: a data box containing NULLs, blank text, or nonfinite numbers.",
+      "sections": [
+        {
+          "id": "missing-steps",
+          "title": "Fill or remove missing values",
+          "paragraphs": [],
+          "steps": [
+            "Select the input box and choose “{{Ausentes}}”. Check only the columns you want to handle. “{{Solo numéricas}}” is in the columns menu.",
+            "Under “{{Qué valores tratar}}”, decide whether to enable “{{Incluir texto vacío o con espacios}}” and “{{Incluir NaN e infinitos}}”. NULL always counts as missing.",
+            "Choose an “{{Acción}}”: “{{Media}}”, “{{Mediana}}”, “{{Moda}}”, “{{Valor indicado}}”, “{{Retirar filas afectadas}}”, or “{{Retirar columnas afectadas}}”. Mean and median require numeric columns. For a specified value, fill in “{{Valor de reemplazo}}”.",
+            "Wait for “{{Impacto antes de aplicar}}” counts. Review affected cells and rows. Choose “{{Aplicar y crear versión}}”.",
+            "For the original help CSV, check only x and choose “{{Media}}”. One cell in six rows should be affected. Analyze x from the new box: n=6, mean=6, no excluded observations, and sample standard deviation ≈2.828427."
+          ],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "missing-caution",
+          "title": "Before interpreting the result",
+          "paragraphs": [
+            "Imputation fills data from observed values; it does not recover a lost measurement. It can reduce spread and change associations. VAPULA preserves warnings in later analyses but does not statistically adjust for that uncertainty. Mean and median promote the output to DOUBLE; very large integers may lose precision.",
+            "An entirely missing column has no observed mean, median, or mode. Use a justified value or remove it. Mode ties use the smallest observed value according to the data type. Removing affected rows drops any row affected in the selected columns; removing affected columns drops selected columns that contain missing values."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        }
+      ],
+      "related": [
+        {
+          "topic": "glossary",
+          "section": "missing",
+          "title": "NULL, NaN, and imputation"
+        },
+        {
+          "topic": "quality",
+          "section": null,
+          "title": "Review quality before correcting"
+        }
+      ],
+      "offersSample": false
+    },
+    {
+      "id": "quality",
+      "group": "tasks",
+      "title": "Review quality and inspect evidence",
+      "summary": "Starting point: a dataset version to review before analysis.",
+      "sections": [
+        {
+          "id": "quality-steps",
+          "title": "Find candidates for review",
+          "paragraphs": [],
+          "steps": [
+            "Select the input and choose “{{Calidad}}”. Review the rules for missing values, nonfinite numbers, blank text, and IQR outlier candidates.",
+            "If appropriate, select key columns for duplicates or enable a range with “{{Mínimo}}” and “{{Máximo}}”. Enter numeric limits using a decimal point. Check the column name displayed next to the limits: the range applies to that column.",
+            "Choose “{{Revisar calidad}}” and open “{{Resultado}}”. For a rule with candidate rows, choose “{{Ver evidencia}}”: up to 100 examples are shown.",
+            "Decide whether each finding is an error in your context. Make corrections in a new box and run quality again on that output to verify the change."
+          ],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "quality-result",
+          "title": "What is retained",
+          "paragraphs": [
+            "Findings are saved in the project with their dataset version. Detection does not change the table or establish an error. The 100 evidence rows are examples; the count refers to the rule applied to the version. Findings can be included in PDF or Markdown reports. A results CSV does not export those evidence rows."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        }
+      ],
+      "related": [
+        {
+          "topic": "glossary",
+          "section": "outliers",
+          "title": "Interpret IQR and outliers"
+        },
+        {
+          "topic": "edit",
+          "section": null,
+          "title": "Correct data"
+        }
+      ],
+      "offersSample": false
+    },
+    {
+      "id": "analyze",
+      "group": "tasks",
+      "title": "Choose and run an analysis",
+      "summary": "Starting point: a reviewed dataset version and a statistical question.",
+      "sections": [
+        {
+          "id": "analyze-steps",
+          "title": "Configure and save a result",
+          "paragraphs": [],
+          "steps": [
+            "Select the input and choose “{{Analizar}}”. Set “{{Prueba}}” according to the questions below.",
+            "Choose “{{Variable X}}” and, where required, “{{Variable Y}}”. Chi-square uses “{{Variable categórica X}}” and “{{Variable categórica Y}}”. For group comparisons, choose “{{Variable de grupo}}” and, when shown, two distinct values for “{{Grupo A}}” and “{{Grupo B}}”.",
+            "For a one-sample t test, enter “{{Media de referencia μ0 (punto decimal)}}”. For tests that offer it, choose “{{Nivel de significación α}}” before inspecting the result. Read the test assumptions.",
+            "Choose “{{Ejecutar paso}}”. Under “{{Resultado}}”, check valid and excluded counts, metrics, and “{{Método, supuestos y advertencias}}”. The result and its provenance are saved in the project."
+          ],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "methods",
+          "title": "Which test answers your question",
+          "paragraphs": [],
+          "steps": [],
+          "bullets": [
+            "“{{Descriptiva}}”: summarizes one numeric variable with n, mean, median, quartiles, and spread. This is the recommended starting point.",
+            "“{{t de una muestra}}”: compares a mean with a reference. “{{t de muestras pareadas}}”: compares X−Y measured on the same units; uses complete pairs.",
+            "“{{t de Welch · dos grupos}}”: compares means of two independent groups without requiring equal variances. “{{ANOVA de un factor}}”: compares two or more means assuming independence, comparable variances, and approximately normal residuals. It requires at least two finite values per group; it does not identify which groups differ and has no post-hoc tests.",
+            "“{{U de Mann–Whitney}}”: compares distributions in two independent groups using ranks. Its p-value is a two-sided approximation with tie and continuity corrections; it is not exact and does not always compare medians.",
+            "“{{Chi-cuadrado de independencia}}”: assesses association between categories using counts. Review low expected counts; there is no Yates correction or Fisher exact alternative.",
+            "“{{Correlación de Pearson}}” measures linear association; “{{Correlación de Spearman}}” measures monotonic rank association. They report a coefficient and n without a p-value. Association does not establish causation.",
+            "“{{Regresión lineal simple}}” fits Y = intercept + slope × X. It reports R² and residual metrics; multiple regression, coefficient intervals, and complete residual diagnostics are not included."
+          ],
+          "code": null
+        },
+        {
+          "id": "interpret",
+          "title": "Interpret results carefully",
+          "paragraphs": [
+            "A p-value does not measure effect size, practical importance, or the probability that the null hypothesis is true. Review magnitude, intervals where available, units, study design, sample size, and warnings. There is no automatic multiple-testing correction. An error or undefined metric requires a data review; it is not replaced by zero."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        }
+      ],
+      "related": [
+        {
+          "topic": "glossary",
+          "section": "inference",
+          "title": "p, α, confidence intervals, and effect sizes"
+        },
+        {
+          "topic": "glossary",
+          "section": "regression",
+          "title": "Read a regression"
+        },
+        {
+          "topic": "requirements",
+          "section": "limits",
+          "title": "Row and group limits"
+        }
+      ],
+      "offersSample": false
+    },
+    {
+      "id": "charts",
+      "group": "tasks",
+      "title": "Create and style a chart",
+      "summary": "Starting point: select an executed dataset version.",
+      "sections": [
+        {
+          "id": "chart-steps",
+          "title": "Create the figure",
+          "paragraphs": [],
+          "steps": [
+            "Choose “{{Gráfico}}”. In the inspector set “{{Tipo}}”: “{{Histograma}}”, “{{Barras verticales}}”, “{{Barras horizontales}}”, “{{Dispersión}}”, “{{Línea}}”, “{{Área}}”, “{{Boxplot}}”, or “{{Puntos y tallos}}”. Choose “{{X}}” and, for scatter, line, or area, a numeric “{{Y}}”.",
+            "Choose “{{Actualizar gráfico}}” and open the “{{Gráfico}}” tab below. For the help CSV, a histogram of x uses five finite values from the original input.",
+            "Under “{{Diseño}}”, choose a “{{Paleta}}” or a “{{Personalizado}}” color. “{{Color HEX}}” accepts six digits, such as #256A8A. Fill in “{{Título del gráfico}}” and axis labels; empty fields use automatic labels.",
+            "Adjust “{{Mostrar cuadrícula}}”, “{{Forma}}”, “{{Tamaño}}”, “{{Grosor}}”, or “{{Mostrar puntos}}” where available for that chart type. For a histogram, set between 5 and 100 bins.",
+            "Choose “{{Aplicar y actualizar gráfico}}” to save the style and refresh data. “{{Actualizar gráfico}}” also applies it in this inspector. Export the figure through a PDF or Markdown report."
+          ],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "chart-limits",
+          "title": "What each chart represents",
+          "paragraphs": [],
+          "steps": [],
+          "bullets": [
+            "Histogram: equal-width bins, omitting empty ones; a constant variable produces one bin. Bars and lollipop charts show frequencies for up to the 30 most common categories.",
+            "Scatter, line, and area: the first 2,000 complete finite pairs, without random sampling. Lines and areas are sorted by X. Do not assume they represent the entire dataset.",
+            "Boxplot: type-7 quartiles and whiskers at observations within 1.5 IQR. Outliers are counted but their individual points are not drawn.",
+            "After reopening, styling persists and the chart is regenerated by running its box. Styling changes presentation, not data or metrics."
+          ],
+          "code": null
+        }
+      ],
+      "related": [
+        {
+          "topic": "reports",
+          "section": null,
+          "title": "Include charts in a report"
+        },
+        {
+          "topic": "troubleshooting",
+          "section": "chart",
+          "title": "A chart is missing or its color is not applied"
+        },
+        {
+          "topic": "glossary",
+          "section": "chart",
+          "title": "Bins, HEX, and whiskers"
+        }
+      ],
+      "offersSample": false
+    },
+    {
+      "id": "reports",
+      "group": "tasks",
+      "title": "Export a report",
+      "summary": "Starting point: at least one executed analysis, quality finding, or chart.",
+      "sections": [
+        {
+          "id": "report-steps",
+          "title": "Choose content, format, and destination",
+          "paragraphs": [],
+          "steps": [
+            "For an individual analysis, select its box. To combine outputs, add “{{Informe}}”, check “{{Qué salidas incluir}}” in the inspector, and choose “{{Actualizar informe}}”. Only analysis, quality, and chart outputs can be connected.",
+            "Use “{{Datos}}” → “{{Exportar informe…}}” (⌘E). Export is also available in a result or the “{{Informe}}” tab. Review “{{Qué incluir}}”: the selected box, an individual result, or “{{Proyecto completo}}”, depending on where you started.",
+            "Under “{{Formato}}”, choose “{{PDF}}”, “{{Markdown + imágenes}}”, or “{{CSV de resultados}}”. Check counts of results, findings, and charts, and any excluded pending charts. Exporting does not execute drafts.",
+            "Choose “{{Elegir destino…}}”. Select a folder and a new filename. VAPULA protects existing files even if the system dialog offers to replace them. Save using the system dialog.",
+            "Open the file in the selected folder. For the first example, confirm that the report includes the descriptive result for x, 5 valid observations, 1 excluded observation, and mean 6. Also check the dataset version, provenance, and warnings; report body text may use mixed languages."
+          ],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "formats",
+          "title": "What each format includes",
+          "paragraphs": [],
+          "steps": [],
+          "bullets": [
+            "PDF: selectable text and charts embedded as PNGs. No external image files are needed. Charts are raster images; text is vector-based.",
+            "Markdown: an .md file plus associated PNG images when charts are included, using relative links. Move or share the document and images together, preserving names and relative locations.",
+            "Results CSV: metrics from executed analyses, using technical keys. It contains no charts, findings, or dataset rows. Use data CSV or Parquet export for the data table.",
+            "Whole-project export includes historical results and findings, plus ready charts in the workflow. A report box limits scope to its connections. Calculated profiles are available in global Markdown; profile tables in PDF and report boxes are not yet implemented. Up to 32 charts can be included per report."
+          ],
+          "code": null
+        }
+      ],
+      "related": [
+        {
+          "topic": "export-data",
+          "section": null,
+          "title": "Export the data table"
+        },
+        {
+          "topic": "troubleshooting",
+          "section": "export",
+          "title": "I cannot save or content is missing"
+        },
+        {
+          "topic": "glossary",
+          "section": "provenance",
+          "title": "Understand provenance"
+        }
+      ],
+      "offersSample": false
+    },
+    {
+      "id": "export-data",
+      "group": "tasks",
+      "title": "Export data and back up a project",
+      "summary": "Starting point: select exactly the dataset version you want to share or preserve.",
+      "sections": [
+        {
+          "id": "export-data-steps",
+          "title": "Save a table outside the project",
+          "paragraphs": [],
+          "steps": [
+            "Select the box or dataset version and check its rows and columns under “{{Datos}}”. A table search does not limit this export.",
+            "Under “{{Datos}}”, use “{{Exportar}}” → “{{CSV…}}” or “{{Parquet…}}”; the menu bar also provides “{{Datos}}” → “{{Exportar CSV…}}” and “{{Exportar Parquet…}}”.",
+            "Choose a folder and a new filename. Open the generated file or import it into another project, then check counts and values. CSV is a text table; Parquet preserves column types. Neither preserves the full workflow or result history."
+          ],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "backup",
+          "title": "Back up and reopen all work",
+          "paragraphs": [],
+          "steps": [
+            "Wait for any operation to finish. Resolve drafts when prompted and use “{{Guardar flujo}}” (⌘S). Close the project with “{{Cerrar proyecto}}” before copying or moving it.",
+            "In Finder, copy the complete .vapula package to your backup folder. Do not copy only manifest.json or data.duckdb. Do not manipulate internal lock or recovery files.",
+            "Open the copy with “{{Abrir proyecto…}}” and verify versions, results, and workflow. Run chart boxes to regenerate figures. Open projects from this version with a compatible VAPULA version; older binaries do not understand every new operation."
+          ],
+          "bullets": [],
+          "code": null
+        }
+      ],
+      "related": [
+        {
+          "topic": "troubleshooting",
+          "section": "recovery",
+          "title": "Recover an interrupted session"
+        },
+        {
+          "topic": "storage",
+          "section": null,
+          "title": "Where data is stored"
+        }
+      ],
+      "offersSample": false
+    },
+    {
+      "id": "glossary",
+      "group": "terms",
+      "title": "Data and statistics glossary",
+      "summary": "Use ⌘F in help to find a term. Spanish equivalents and keys used in CSV files or reports are included.",
+      "sections": [
+        {
+          "id": "workflow",
+          "title": "Box, workflow, input, version / Caja, flujo, entrada, versión",
+          "paragraphs": [
+            "A box is a canvas step; a workflow is its graph of connections. An input is the version or output supplied to a step. An immutable dataset version is a saved table that is not overwritten: each transformation creates another. These appear in the canvas, Inspector, and History. Select the correct version before interpreting or exporting results."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "draft",
+          "title": "Draft, pending, previous output / Borrador, pendiente, salida anterior",
+          "paragraphs": [
+            "A draft preserves unapplied form changes during the session. An unconfigured state means parameters are missing; a pending state means recalculation is needed. An available-result state identifies an executed output. These states appear in the inspector. A visible previous output may not represent current settings. Forced termination can lose unapplied drafts."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "types",
+          "title": "Physical type, scale, cast / Tipo físico, escala, conversión",
+          "paragraphs": [
+            "Physical type describes storage: VARCHAR text, BIGINT integer, DOUBLE approximate numeric value, DATE date. It appears in import preview, profiles, and type conversion. Measurement scale is conceptual (nominal, ordinal, or numeric); a 1/2 code is not continuous simply because it is an integer. Metadata editing is not yet available. TRY_CAST attempts conversion and produces NULL for incompatible values; review new NULLs and possible precision changes."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "missing",
+          "title": "NULL, NaN, infinity, imputation / Valores ausentes e imputación",
+          "paragraphs": [
+            "NULL means a missing value, not zero or the literal text \"NULL\". NaN is an undefined numeric result; ±Inf are infinities and are not finite values. They appear in Data, profiles, and warnings. Missing-value policy may also include empty or whitespace-only text. Imputation fills a missing value using a mean, median, mode, or constant; uncertainty about the lost measurement remains."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "profile",
+          "title": "Profile, valid, excluded, distinct / Perfil, válidos, excluidos, distintos",
+          "paragraphs": [
+            "A profile summarizes each column over the whole version. n or Valid observations counts values used; in a paired test it counts complete pairs. Excluded observations fail the analysis requirements, such as missing or nonfinite values; other categories may also be excluded in a two-group comparison. Distinct counts different values, not rows. Check result counts rather than assuming they equal the table total."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "center",
+          "title": "Mean, median, mode / Media, mediana, moda",
+          "paragraphs": [
+            "Mean is the sum divided by n; median is the center of sorted values; mode is the most frequent observed value. They appear in profiles, descriptive statistics, and missing-value handling. In the original example, x has mean and median 6. Mean and median use x’s units; the mean is sensitive to extreme values."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "dispersion",
+          "title": "Spread, SD, variance, range, SE / Dispersión, DE, varianza, rango, error estándar",
+          "paragraphs": [
+            "Sample standard deviation (desviación estándar muestral; sample_sd, SD; DE in Spanish) describes observation spread using divisor n−1; it has the variable’s units. Sample variance (sample_variance) is its square, in squared units. Range is maximum minus minimum. Standard error (standard_error, SE) describes estimator uncertainty, not data spread. These appear in results and reports. In the original example, SD=√10≈3.162278; it is not the standard error."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "outliers",
+          "title": "Quartiles, IQR, outliers / Cuartiles, IQR, atípicos",
+          "paragraphs": [
+            "Q1 and Q3 are the 25th and 75th percentiles using type-7 interpolation. IQR=Q3−Q1 spans the central half. The outlier-candidate rule flags values outside [Q1−1.5×IQR, Q3+1.5×IQR]. These appear in descriptive results, quality findings, and boxplots. An outlier candidate may be valid; do not remove it solely because it is flagged."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "inference",
+          "title": "Hypothesis, p, alpha, CI / Hipótesis, p, α, IC",
+          "paragraphs": [
+            "H0 is the test’s reference hypothesis. A two-sided p-value (p_two_sided) or test p-value (p_value) describes data incompatibility with H0 under the assumptions; it ranges from 0 to 1. Alpha (α) is the chosen threshold, such as 0.05. p<α is interpreted under that decision rule, not as proof of practical importance or causation. It is not the probability that H0 is true.",
+            "A confidence interval (CI; IC in Spanish) appears as lower and upper limits (ci_lower, ci_upper) where the method provides one. A 95% CI comes from a procedure with 95% coverage under repeated sampling and its assumptions; it does not assign a probability to the fixed parameter. Difference intervals retain the variable’s units."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "tests",
+          "title": "t, F, χ², U, z, degrees of freedom / Estadísticos y gl",
+          "paragraphs": [
+            "t compares a difference with its standard error; F compares between-group and within-group variation in ANOVA; χ² compares observed and expected counts; U summarizes ranks between two groups; corrected z standardizes U with tie and continuity adjustments. These are test statistics, not effect sizes. Degrees of freedom (df; gl in Spanish) determines the reference distribution; Welch df can be noninteger. These appear in results, reports, and CSV."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "difference",
+          "title": "A−B, X−Y, μ0 / Diferencias y media de referencia",
+          "paragraphs": [
+            "Difference A−B compares group means in the selected order; a positive value means A exceeds B. A paired t test uses X−Y for the same units; swapping variables changes the sign. μ0 is the one-sample t test’s reference mean, in X’s units. These appear in settings, titles, and results. Sign depends on ordering, not whether an effect is desirable."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "effects",
+          "title": "Cohen d, eta squared, Cramér’s V, rank-biserial / Tamaños de efecto",
+          "paragraphs": [
+            "Cohen d, d_z, and d_av standardize differences by a standard-deviation scale; they are not interchangeable: d_z uses paired differences, while d_av uses a scale based on both groups’ variances. They are unitless and their sign follows comparison order. Eta squared (eta_squared) is between-group SS / total SS, from 0 to 1, in ANOVA. Cramér’s V (cramers_v), from 0 to 1, measures categorical association without direction. Rank-biserial correlation A−B (rank_biserial_a_minus_b), from −1 to 1, summarizes rank dominance between groups. These appear in results and CSV; practical importance depends on context."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "anova",
+          "title": "SS, MS, groups, grand mean / Componentes de ANOVA",
+          "paragraphs": [
+            "SS (sum of squares) measures variation: ss_between across groups and ss_within within groups. MS (mean square) divides each SS by its df; F=ms_between/ms_within. SS and MS use squared variable units. groups counts groups, grand_mean is the observation-weighted overall mean, and minimum_group_n is the smallest group n. These appear in ANOVA results and reports; a global F does not identify differing pairs."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "expected",
+          "title": "Expected counts, cells, corrections / Frecuencias esperadas y correcciones",
+          "paragraphs": [
+            "In chi-square, an expected count is the count under independence, not a percentage. minimum_expected, expected_below_5, expected_below_1, and expected_below_5_fraction summarize small cells; the last is a fraction from 0 to 1. rows and columns count categories, not observations. Low expected counts limit the approximation. yates_correction=0 means Yates correction was not applied. In Mann–Whitney, tie_groups and tied_observations count ties, while continuity_correction documents the statistic adjustment. These appear in metrics and CSV; corrections cannot fix an unsuitable study design."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "correlation",
+          "title": "Pearson r, Spearman ρ / Coeficientes de correlación",
+          "paragraphs": [
+            "r (pearson_r) measures linear association; ρ (spearman_rho) measures monotonic rank association. Both range from −1 to 1 and are unitless. Sign indicates direction; zero does not rule out every relationship. They appear in results and reports; VAPULA does not calculate their p-values. A constant variable can make the coefficient undefined."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "regression",
+          "title": "Slope, intercept, R², residuals / Métricas de regresión",
+          "paragraphs": [
+            "Slope is the change in Y per unit X, in Y/X units. Intercept is fitted Y at X=0, which may be outside the observed range. R² (r_squared) summarizes the proportion of Y variation explained by this line in the fitted data; it does not establish causation or guarantee external prediction.",
+            "A residual is observed minus fitted Y. residual_sum_squares sums squared residuals (Y² units); residual_sd is residual scale (Y units); slope_se is the slope standard error (Y/X). These appear in simple linear regression results and reports. Constant Y can make R² undefined. Complete diagnostic plots and full residual export are not yet available."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "chart",
+          "title": "Bin, frequency, whisker, HEX, PNG / Términos de gráficos",
+          "paragraphs": [
+            "A bin groups histogram values by equal width; frequency is its observation count or a category count. Boxplot whiskers reach observations within 1.5 IQR of the quartiles; they need not be the minimum and maximum. HEX encodes an RGB color in six digits, such as #256A8A. PNG is a raster image used in reports. These appear in styling, figures, and export. Color does not change metrics; enlarging a PNG cannot recover unlimited detail."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "provenance",
+          "title": "Provenance, SHA-256, Markdown, Parquet / Procedencia y formatos",
+          "paragraphs": [
+            "Provenance links sources, versions, settings, and results to trace how an output was produced. SHA-256 is a fingerprint of the imported file; it helps compare content but does not establish scientific validity. Markdown (.md) is structured text with image links. CSV/TSV are comma/tab-separated text tables; Parquet is a typed binary table format. These appear in import, the inspector, and reports. An exported file does not replace the .vapula package for resuming all work."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "design",
+          "title": "Observation, group, variable, pairs / Observación, grupo, variable, pares",
+          "paragraphs": [
+            "An observation is a measured unit, usually a row; a variable is a characteristic, usually a column. A group is a category used to compare observations. Complete pairs have finite X and Y in the same row. These appear in import and analysis. In the help CSV, id identifies six rows and group separates A/B; row 3 is not a complete pair because x is missing. Repeated measurements on one person are not automatically independent observations."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "assumptions",
+          "title": "Independence, normality, homoscedasticity / Supuestos estadísticos",
+          "paragraphs": [
+            "Independence means observations do not determine one another under the study design; it cannot be verified by looking at a table alone. Approximate normality concerns the distribution relevant to a test: differences for paired t tests, for example, and residuals for ANOVA. Homoscedasticity means comparable error spread across levels or fitted values. These assumptions appear in analysis guidance and reports; VAPULA explains them but does not automatically certify them. Violations can affect p-values and interval validity."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "ranks",
+          "title": "Ranks, ties, monotonic association / Rangos, empates, asociación monótona",
+          "paragraphs": [
+            "A rank is a value’s position in a sorted sample. Equal values are ties and receive average ranks. This differs from Range=maximum−minimum in descriptive statistics. A monotonic relationship tends to increase or decrease consistently without necessarily being a straight line. These concepts appear in Spearman and Mann–Whitney. Many ties limit information; a high correlation does not establish causation."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "duplicates",
+          "title": "Key, duplicate, finding, evidence / Clave, duplicado, hallazgo, evidencia",
+          "paragraphs": [
+            "A key is a chosen column or combination used to identify records. A duplicate repeats that key under the rule, but may be valid when the key does not distinguish repeated measurements. A finding is a detected candidate; its evidence shows up to 100 rows for review. These appear in Quality and reports. Check context and key choice before removing data; detection does not change the table."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "metric-keys",
+          "title": "Metric keys in CSV / Claves de métricas",
+          "paragraphs": [
+            "Technical keys stay the same when language changes: mean, median, minimum, maximum, and range name their descriptive metrics; mean_x/mean_y are means of included pairs; sample_mean is the sample mean; n_pairs counts complete pairs; n_a/n_b and mean_a/mean_b describe selected groups. mean_difference is the difference defined by the test, while difference_sd is the standard deviation of paired differences. reference_mean or hypothesized_mean is μ0. difference_ci_lower/upper are difference CI limits. These appear in CSV and sometimes reports; redundant aliases may be hidden on screen. Also consult the inference, effect-size, ANOVA, and regression entries."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        }
+      ],
+      "related": [
+        {
+          "topic": "analyze",
+          "section": null,
+          "title": "Choose an analysis"
+        },
+        {
+          "topic": "reports",
+          "section": null,
+          "title": "Export results with provenance"
+        }
+      ],
+      "offersSample": false
+    },
+    {
+      "id": "troubleshooting",
+      "group": "support",
+      "title": "Troubleshoot common problems",
+      "summary": "Start with what you see on screen. Keep a closed-project backup before attempting data recovery.",
+      "sections": [
+        {
+          "id": "import-fails",
+          "title": "I cannot import, or I see only one column",
+          "paragraphs": [],
+          "steps": [
+            "Check that the file is CSV, TSV, or Parquet and text is UTF-8. Excel (.xlsx) is unsupported: export it to CSV or Parquet first.",
+            "Adjust delimiter, decimal separator, and headers in the import dialog, then choose “{{Actualizar vista previa}}”. For ; with decimal comma, use “{{Punto y coma}}” and “{{Coma}}”. If type conflicts persist, import with “{{Todo como texto}}” and convert later while reviewing new NULLs.",
+            "If the path contains * ? [ ] { }, rename the file or folder. Check read access and free space for the project, versions, and temporary files. Retry and verify columns and row count after import."
+          ],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "pending",
+          "title": "A box has no input or shows an earlier result",
+          "paragraphs": [],
+          "steps": [
+            "Select the box and check “{{Por configurar}}”, “{{Por ejecutar}}”, or “{{Revisa la configuración}}”. Enable Inspector or Preview from Panels if hidden.",
+            "If the input is unavailable, choose “{{Ejecutar entrada}}” or run the previous box. Check “{{Cambiar entrada…}}” and connection compatibility.",
+            "Resolve drafts by applying them with the task button or choosing “{{Descartar este borrador}}” if they are no longer needed. Run again and verify “{{Resultado disponible}}” and the refreshed output."
+          ],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "cast",
+          "title": "Conversion produced NULLs or changed numbers",
+          "paragraphs": [],
+          "steps": [
+            "Return to the input version in “{{Historial}}” and inspect values and type. The source and earlier versions are preserved.",
+            "Adjust import formatting or the conversion target type. Check new NULL counts and examples before confirming. The preview does not detect every DOUBLE rounding or precision change.",
+            "Create another version and calculate its profile. Check valid and missing counts and expected examples; connect analyses to the corrected version."
+          ],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "statistics",
+          "title": "Variables are missing, analysis fails, or counts differ",
+          "paragraphs": [],
+          "steps": [
+            "If there are no numeric variables, check whether you imported everything as text. Convert to DOUBLE or BIGINT and review the impact. If a mean or correlation is undefined, check sample size, variation, and finite values.",
+            "For comparisons, choose two distinct groups with enough observations. ANOVA needs at least two finite observations per group. Review low-expected-count warnings for chi-square.",
+            "Check input version, complete pairs, missing values, and excluded categories. Searching the Data tab does not filter an analysis. If a row limit is exceeded, explicitly create a justified filtered version or use another tool; VAPULA does not silently sample. Run again and confirm counts and warnings."
+          ],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "chart",
+          "title": "A chart is missing, unchanged, or has an invalid color",
+          "paragraphs": [],
+          "steps": [
+            "Select the chart box and choose “{{Actualizar gráfico}}”. After reopening, settings persist but figures must be regenerated. For paired charts, choose compatible X and Y.",
+            "If Color HEX disables the button, enter six digits such as #256A8A. A low-contrast warning recommends another color or palette; it does not change your choice automatically. Choose “{{Aplicar y actualizar gráfico}}”.",
+            "Check the figure in its tab and review its scope: first 2,000 pairs or 30 categories depending on type. A dataset with no valid values may not produce a figure."
+          ],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "export",
+          "title": "I cannot save, or a report is incomplete",
+          "paragraphs": [],
+          "steps": [
+            "Check “{{Qué incluir}}” and format. Use PDF or Markdown for charts or findings; CSV contains analysis metrics only. Run pending boxes and update the report before exporting. Whole-project scope also includes historical results.",
+            "Choose a new filename, a writable folder, and sufficient free space. If the macOS save button remains disabled, reselect the folder; you can use ⇧⌘G, enter the folder path, and press Return.",
+            "Open the generated file in the selected folder. If Markdown images are missing, restore associated PNGs and preserve relative links. PDF profile tables are not implemented: calculate the profile and use whole-project Markdown instead."
+          ],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "recovery",
+          "title": "A project is in use or closed unexpectedly",
+          "paragraphs": [],
+          "steps": [
+            "Only one instance can write a project. Close the other instance or its project, then reopen. Do not delete internal lock, session, or database files.",
+            "After interruption, VAPULA checks consistency when reopening. If “{{Sesión interrumpida: proyecto verificado}}” appears, read the count and continue from the last complete step. Additional unreferenced tables are preserved.",
+            "Check dataset versions and a known result. Unapplied drafts may have been lost. If inconsistency or corruption prevents opening, preserve the package and restore a closed-project backup; the app does not repair physical corruption."
+          ],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "cancel",
+          "title": "Cancellation is slow, or the app will not close",
+          "paragraphs": [
+            "Choose “{{Cancelar}}” once and wait: the current synchronous query must finish before uncommitted work is discarded. Progress phases are not percentages. Earlier completed steps remain saved. If “{{Hay una operación en curso}}” appears, return to the app and wait or cancel; then check the last completed step before closing."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        }
+      ],
+      "related": [
+        {
+          "topic": "requirements",
+          "section": null,
+          "title": "Limits and pending features"
+        },
+        {
+          "topic": "export-data",
+          "section": "backup",
+          "title": "Create a complete backup"
+        }
+      ],
+      "offersSample": false
+    },
+    {
+      "id": "requirements",
+      "group": "data",
+      "title": "Formats, requirements, and limits",
+      "summary": "The documented features require no account, Python, R, or online services.",
+      "sections": [
+        {
+          "id": "requirements",
+          "title": "Requirements and permissions",
+          "paragraphs": [
+            "The published build targets Apple Silicon with a minimum deployment target of macOS 14. Execution on the minimum version and another Mac still needs validation. This development distribution is ad-hoc signed; Developer ID signing and notarization are pending. If macOS blocks it, verify its source and consult the repository’s distribution instructions; do not disable system-wide protections.",
+            "You need read access to source files and write access to project and export folders. Select locations through native dialogs and respond to macOS file-access prompts. The documented tasks do not require camera, microphone, or location access. End users do not need development components installed."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "formats",
+          "title": "Supported files",
+          "paragraphs": [],
+          "steps": [],
+          "bullets": [
+            "Input: UTF-8 CSV and TSV with or without BOM, and Parquet. Text delimiters: automatic, comma, semicolon, tab, or pipe. Decimal point or comma; optional date format. Convert Excel files outside VAPULA.",
+            "Projects: .vapula packages. Data output: CSV or Parquet. Reports: PDF, Markdown with PNGs, and metrics CSV. Arbitrary SQL, scripts, third-party nodes, and plugins are not executed."
+          ],
+          "code": null
+        },
+        {
+          "id": "limits",
+          "title": "Limits that affect use",
+          "paragraphs": [],
+          "steps": [],
+          "bullets": [
+            "Up to 256 columns. Visible tables use 100-row pages; import preview shows up to 20 rows. Profile and descriptive queries cover the entire version.",
+            "Analyses that materialize numeric observations in memory reject inputs over 200,000 rows without automatic sampling. Grouped materialization allows up to 100 groups; chi-square allows up to 50 levels per variable and 2,500 cells.",
+            "Up to 500 boxes per workflow; undo retains 60 session changes. Row removal accepts up to 10,000 identified rows per operation; normal selection uses 100-row pages. Quality evidence shows up to 100 examples per finding.",
+            "Scatter, line, and area show the first 2,000 pairs; frequency charts show up to 30 categories; histograms have 5–100 bins; reports allow up to 32 charts. These limits do not imply representative sampling.",
+            "DOUBLE uses floating-point precision. Very large integers and decimals can lose resolution in numeric analyses. Each version needs additional storage; there is no size estimator or interface for compaction."
+          ],
+          "code": null
+        },
+        {
+          "id": "pending-features",
+          "title": "Development release status",
+          "paragraphs": [
+            "The canvas, preparation, editing, missing-value handling, ten statistical methods, eight chart forms, and reports are implemented within the limits above. There is no multiple regression, table joining, post-hoc testing, multiple-comparison correction, exact Mann–Whitney, or Fisher exact test. PDF/report-box profiles, metadata editing, full regression diagnostics, and complete report localization remain pending.",
+            "This help does not certify a complete VoiceOver, contrast, window-size, extreme-data, or cross-macOS review. The documented visible options are built into this development release; no extra experimental modules need downloading."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        }
+      ],
+      "related": [
+        {
+          "topic": "storage",
+          "section": null,
+          "title": "Privacy and storage"
+        },
+        {
+          "topic": "troubleshooting",
+          "section": null,
+          "title": "Recover from a problem"
+        }
+      ],
+      "offersSample": false
+    },
+    {
+      "id": "storage",
+      "group": "data",
+      "title": "Where data is stored and how to work offline",
+      "summary": "Your project contains the work; reports are saved only where you choose to export them.",
+      "sections": [
+        {
+          "id": "storage",
+          "title": "Project data and preferences",
+          "paragraphs": [
+            "The project is stored where you choose when creating it. Its .vapula package contains data.duckdb (data and versions) and manifest.json (metadata, workflow, and results), plus session files where needed. Treat it as one unit and close it before copying or moving it. Language and appearance settings are stored locally in VAPULA’s macOS preferences.",
+            "Sources are materialized into the database without changing the original file. Example data and reports are saved to your selected destination. Keep Markdown PNGs with the document. Inspector drafts and undo/redo belong to the session and are not a backup."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        },
+        {
+          "id": "offline",
+          "title": "Offline and account-free",
+          "paragraphs": [
+            "Importing local files, preparation, analysis, charting, exporting, and this help work offline. There is no telemetry, online AI, or automatic updater. No account is requested. Voluntary external links, such as Ko-fi or GitHub, open a browser and may require Internet. If you choose a folder synced by another service, that service manages synchronization outside VAPULA.",
+            "Use complete local copies for work and backups. Only one instance can write a project. To share results without handing over all data, review report scope before exporting; whole-project exports can include historical results."
+          ],
+          "steps": [],
+          "bullets": [],
+          "code": null
+        }
+      ],
+      "related": [
+        {
+          "topic": "export-data",
+          "section": "backup",
+          "title": "Back up a complete project"
+        },
+        {
+          "topic": "reports",
+          "section": null,
+          "title": "Review report scope"
+        }
+      ],
+      "offersSample": false
+    }
+  ],
+  "referencedLabels": [
+    "ANOVA de un factor",
+    "Abrir proyecto…",
+    "Acción",
+    "Actualizar gráfico",
+    "Actualizar informe",
+    "Actualizar vista previa",
+    "Agregación",
+    "Agrupar por",
+    "Agrupar y agregar",
+    "Ajustar al lienzo",
+    "Ajustes",
+    "Analizar",
+    "Anterior",
+    "Apariencia",
+    "Aplicar y actualizar gráfico",
+    "Aplicar y crear versión",
+    "Aritmética",
+    "Ascendente",
+    "Ausentes",
+    "Automático",
+    "Ayuda de VAPULA",
+    "Añadir columna…",
+    "Añadir fila…",
+    "Barras horizontales",
+    "Barras verticales",
+    "Biblioteca",
+    "Boxplot",
+    "Buscar",
+    "Buscar en la ayuda",
+    "CSV de resultados",
+    "CSV…",
+    "Cabeceras",
+    "Calcular perfil",
+    "Calcular perfil completo",
+    "Calidad",
+    "Cambiar entrada…",
+    "Cambiar tipo",
+    "Campos vacíos como NULL",
+    "Cancelar",
+    "Cerrar proyecto",
+    "Chi-cuadrado de independencia",
+    "Claro",
+    "Color HEX",
+    "Columna",
+    "Columna derivada",
+    "Coma",
+    "Condición",
+    "Corregir una celda…",
+    "Correlación de Pearson",
+    "Correlación de Spearman",
+    "Crear proyecto VAPULA",
+    "Crear versión",
+    "Datos",
+    "Decimal",
+    "Dejar como NULL",
+    "Delimitador",
+    "Descartar este borrador",
+    "Descendente",
+    "Descriptiva",
+    "Deshacer cambio del flujo",
+    "Desviación estándar muestral",
+    "Diseño",
+    "Dispersión",
+    "Duplicar caja",
+    "Editar",
+    "Ejecutar entrada",
+    "Ejecutar paso",
+    "Ejecutar paso seleccionado",
+    "Ejecutar pasos pendientes",
+    "Elegir destino…",
+    "En esta página",
+    "English",
+    "Español",
+    "Exportar",
+    "Exportar CSV…",
+    "Exportar Parquet…",
+    "Exportar informe…",
+    "Filtrar",
+    "Flujo",
+    "Forma",
+    "Formato",
+    "Fuentes",
+    "Glosario",
+    "Grosor",
+    "Grupo A",
+    "Grupo B",
+    "Gráfico",
+    "Guardar datos de ejemplo…",
+    "Guardar detalles",
+    "Guardar flujo",
+    "Hay una operación en curso",
+    "Histograma",
+    "Historial",
+    "Idioma",
+    "Impacto antes de aplicar",
+    "Importar",
+    "Importar datos",
+    "Importar datos…",
+    "Incluir NaN e infinitos",
+    "Incluir texto vacío o con espacios",
+    "Informe",
+    "Inicializar como NULL",
+    "Inspector",
+    "Línea",
+    "Markdown + imágenes",
+    "Media",
+    "Media de referencia μ0 (punto decimal)",
+    "Mediana",
+    "Moda",
+    "Mostrar cuadrícula",
+    "Mostrar puntos",
+    "Máximo",
+    "Método, supuestos y advertencias",
+    "Mínimo",
+    "Nivel de significación α",
+    "Nombre de columna",
+    "Nombre personalizado",
+    "Nombre y notas…",
+    "Notas",
+    "Nuevo nombre",
+    "Nuevo proyecto…",
+    "Nuevo valor",
+    "Operación",
+    "Ordenar",
+    "Oscuro",
+    "PDF",
+    "Paleta",
+    "Paneles",
+    "Parquet…",
+    "Pasos del flujo",
+    "Personalizado",
+    "Por configurar",
+    "Por ejecutar",
+    "Preparar",
+    "Proyecto completo",
+    "Prueba",
+    "Punto",
+    "Punto y coma",
+    "Puntos y tallos",
+    "Qué incluir",
+    "Qué salidas incluir",
+    "Qué valores tratar",
+    "Regresión lineal simple",
+    "Rehacer cambio del flujo",
+    "Renombrar",
+    "Resultado",
+    "Resultado disponible",
+    "Retirar columnas afectadas",
+    "Retirar filas afectadas",
+    "Retirar filas seleccionadas…",
+    "Retirar rama",
+    "Revisa la configuración",
+    "Revisar calidad",
+    "Seleccionar columnas",
+    "Sentido",
+    "Sesión interrumpida: proyecto verificado",
+    "Siguiente",
+    "Sistema",
+    "Solo numéricas",
+    "Tamaño",
+    "Tipo",
+    "Todo como texto",
+    "Título del gráfico",
+    "U de Mann–Whitney",
+    "Valor",
+    "Valor de reemplazo",
+    "Valor indicado",
+    "Valor inicial",
+    "Variable X",
+    "Variable Y",
+    "Variable categórica X",
+    "Variable categórica Y",
+    "Variable de grupo",
+    "Ver evidencia",
+    "Vista previa",
+    "X",
+    "Y",
+    "t de Welch · dos grupos",
+    "t de muestras pareadas",
+    "t de una muestra",
+    "Área"
+  ]
+}

@@ -52,7 +52,7 @@ struct ChartStylePanel: View {
           VStack(alignment: .leading, spacing: 8) {
             Stepper(
               L("Intervalos: \(configuration.binCount)"), value: $configuration.binCount, in: 5...100)
-            Text(L("Pulsa Actualizar datos después de cambiar los intervalos."))
+            Text(L("Los intervalos se aplican al actualizar el gráfico."))
               .font(.caption).foregroundStyle(.secondary)
           }
         }

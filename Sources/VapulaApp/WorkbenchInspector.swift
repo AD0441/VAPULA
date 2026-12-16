@@ -7,6 +7,7 @@ struct WorkbenchInspector: View {
     VStack(alignment: .leading, spacing: 0) {
       HStack {
         Text(L("Inspector")).font(.system(size: 12, weight: .semibold)); Spacer()
+        HelpButton(topic: workspace.workflowNode.map { HelpNavigation.topic(for: $0.kind) } ?? "workflow")
         Image(systemName: "slider.horizontal.3").foregroundStyle(.secondary).accessibilityHidden(true)
       }.padding(17).frame(height: 48)
       Divider()

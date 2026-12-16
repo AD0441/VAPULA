@@ -1,6 +1,6 @@
 # VAPULA — Estado de los requerimientos
 
-**Corte:** 1 de diciembre de 2026, America/Santiago.
+**Corte:** 16 de diciembre de 2026, America/Santiago.
 
 **Línea base:** [REQUIREMENTS.md v1.1](REQUIREMENTS.md).
 
@@ -9,6 +9,8 @@
 **Cierre V3 del 10 de noviembre de 2026.** La 0.1.4, build 5, se publicó y su arranque instalado se comprobó en ese corte. [Commit `75ada78`](https://github.com/AD0441/VAPULA/commit/75ada78231628f87a6faa85e437670f89e8ee10a) · [CI satisfactoria](https://github.com/AD0441/VAPULA/actions/runs/42828113814).
 
 **Avance preliminar de 0.2 publicado.** La 0.2.0-dev.2 contiene la build interna 0.2.0 (6d2), instalada en `/Applications/VAPULA.app`. Nombres/notas, duplicado, rehacer y ambos sentidos de ordenación incorporados. Pasaron 90 pruebas en 19 suites y se verificaron los 38 archivos del paquete instalado. La [CI del avance](https://github.com/AD0441/VAPULA/actions/runs/46792145759) pasó sobre `b74b354`. El autor confirmó el funcionamiento de nombres/notas, duplicado y deshacer/rehacer tras abrir 6d2. El autor confirmó también el control de ordenación ascendente/descendente en esa build. [Registro de la entrega](CRAFT-0.2-WORKFLOW.md).
+
+**Ayuda ES/EN integrada en desarrollo, build local 6d3.** Guías nativas sin conexión, acceso por menú y contexto, búsqueda, glosario y ejemplo guardable. Se mantienen parciales los requisitos de comprensión, accesibilidad y localización completa de informes. 93 pruebas en 20 suites satisfactorias, firma/41 archivos verificados y ayuda visible confirmada por el autor. La validación del lote y sus pendientes se registran por separado en [Ayuda ES/EN — 16 de diciembre](HELP-2026-12-16.md). La descarga pública de 6d2 descrita arriba es anterior a este lote.
 
 **Documentación/identidad revisada:** [`7caa136`](https://github.com/AD0441/VAPULA/commit/7caa1364daf87f4d4e480924c399bae8f79ea4fd), incorporando después este inventario.
 
@@ -138,7 +140,7 @@ Son cantidades de requisitos, con tamaños distintos; no un porcentaje de avance
 | EST-05 | P0 | Implementado | Regresión centrada con covarianzas, errores disponibles y pruebas de escala/degeneración. [Pruebas][statstests], [definiciones][numerical]. |
 | EST-06 | P1 | Pendiente | Sin exportación completa de residuos, paneles diagnósticos ni intervalos de coeficientes. [Límites][limits]. |
 | EST-07 | P0 | Implementado | Resultados persistidos, etiquetas legibles y selección individual PDF/MD comprobada; alcance global por atajo aún en INF-04. [Pruebas PDF][pdftests], [revisión][validation]. |
-| EST-08 | P1 | Parcial | Ya hay explicaciones previas por método, supuestos y selección contextual de variables; falta comprobar comprensión y suficiencia de la ayuda con usuarios. [Panel estadístico][statisticsui], [presentación][analysispresentation]. |
+| EST-08 | P1 | Parcial | Explicaciones por método, supuestos y selección contextual de variables, más guía de análisis y glosario ES/EN integrados; falta comprobar comprensión y suficiencia con usuarios. [Ayuda](HELP-2026-12-16.md). [Panel estadístico][statisticsui], [presentación][analysispresentation]. |
 
 ## 9. Gráficos y personalización
 
@@ -166,10 +168,10 @@ Son cantidades de requisitos, con tamaños distintos; no un porcentaje de avance
 
 | Código | Prioridad | Estado | Cobertura real y pendiente |
 | --- | --- | --- | --- |
-| UX-01 | P0 | Parcial | Lista de pasos y nombres de formas, inspector más amplio y vista inferior proporcional; recorrido completo sintético y exportaciones reales. Falta evaluación sistemática de claridad con usuarios. [Lote 2][usability]. |
+| UX-01 | P0 | Parcial | Lista de pasos y nombres de formas, inspector más amplio y vista inferior proporcional; recorrido completo sintético y exportaciones reales. Ayuda ES/EN por tareas y acceso contextual incorporados; falta evaluación sistemática de claridad con usuarios. [Ayuda](HELP-2026-12-16.md), [lote 2][usability]. |
 | UX-02 | P0 | Parcial | Lista nativa, atajos de pasos/paneles, menú de entradas compatibles y nombres/selección AX comprobados. Falta recorrido completo sólo con teclado y VoiceOver. [Revisión][usability]. ⌥⌘L reveló y enfocó la lista. Se verificó la selección con flechas. [V3][v3]. |
 | UX-03 | P0 | Parcial | Acento adaptativo, marcas claras en oscuro, paneles ajustados y restricción nativa del mínimo 1060×700. Se observó oscuro y contenido largo; no se certificó el mínimo con la captura remota ni la matriz completa. [Revisión][usability]. |
-| UX-04 | P0 | Parcial | Catálogo ES/EN con 758 entradas y cambio en vivo del recorrido principal, mensajes conocidos y ayudas. Datos/títulos propios conservados. Informes y texto técnico desconocido aún pueden mezclar idiomas; diálogos del sistema siguen macOS. [Revisión][usability], [catálogo][uitext]. |
+| UX-04 | P0 | Parcial | Catálogo ES/EN y cambio en vivo del recorrido principal, mensajes conocidos y ayuda nativa completa en ambos idiomas. [Ayuda y validación](HELP-2026-12-16.md). Datos/títulos propios conservados. Informes y texto técnico desconocido aún pueden mezclar idiomas; diálogos del sistema siguen macOS. [Revisión][usability], [catálogo][uitext]. |
 | UX-05 | P0 | Parcial | Diagnóstico de lectura, HEX y contraste comprobados; selector de paquete/reapertura confirmados. Faltan todos los fallos/cancelaciones y seguimiento del aviso de tabla nativa. [Revisión][usability]. V3 añadió mensajes de destino y verificó el aviso de CSV sin métricas. En la prueba se volvió a elegir la carpeta para habilitar el selector nativo. [V3][v3]. |
 | UX-06 | P1 | Pendiente | No existe todavía estudio registrado de tres recorridos con usuarios ni cierre de tropiezos medidos. Las decisiones de la maqueta no sustituyen esa observación. |
 

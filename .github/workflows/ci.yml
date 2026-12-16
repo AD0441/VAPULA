@@ -17,6 +17,8 @@ jobs:
         run: ./script/test.sh -c release
       - name: Bundle
         run: VAPULA_BUILD_CONFIGURATION=release ./script/build_and_run.sh --build-only
+      - name: Verify bilingual help and bundled resources
+        run: python3 script/export_help.py --check --bundle dist/VAPULA.app
       - name: Verify signature and dependencies
         run: |
           codesign --verify --deep --strict dist/VAPULA.app

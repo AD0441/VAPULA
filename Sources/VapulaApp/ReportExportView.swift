@@ -20,7 +20,7 @@ struct ReportExportView: View {
   var body: some View {
     let preview = plan
     VStack(alignment: .leading, spacing: 20) {
-      Text(L("Exportar informe")).font(.title2.weight(.semibold))
+      HStack { Text(L("Exportar informe")).font(.title2.weight(.semibold)); Spacer(); HelpButton(topic: "reports") }
       Picker(L("Qué incluir"), selection: $scope) {
         ForEach(scopes, id: \.self) { Text(workspace.reportScopeTitle($0)).tag($0) }
       }

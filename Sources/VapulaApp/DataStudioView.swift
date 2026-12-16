@@ -63,7 +63,7 @@ struct ImportView: View {
   @State private var options = ImportOptions()
   var body: some View {
     VStack(alignment: .leading, spacing: 20) {
-      Text(L("Importar datos")).font(.title2.weight(.semibold))
+      HStack { Text(L("Importar datos")).font(.title2.weight(.semibold)); Spacer(); HelpButton(topic: "import") }
       Text(workspace.importURL?.lastPathComponent ?? "").font(.headline)
       Text(
         L("Los datos se incorporan a la base del proyecto; no se conserva una segunda copia del archivo original. Se requiere espacio para los datos, versiones y temporales. La fuente externa permanece intacta.")

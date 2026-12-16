@@ -31,6 +31,16 @@
 
 La [lista de requisitos](docs/REQUIREMENTS.md) recoge lo acordado, las mejoras y la aceptación esperada. La [matriz de estado y pendientes](docs/STATUS.md) distingue lo implementado, lo parcial y las ampliaciones propuestas; la versión preliminar no cierra todos los requisitos indispensables.
 
+## Ayuda / Help
+
+Disponible en la build de desarrollo 6d3. La descarga pública 0.2.0-dev.2 es anterior a esta ayuda. / Available in development build 6d3; the public 0.2.0-dev.2 download predates this help.
+
+Abre **Ayuda → Ayuda de VAPULA** (⌘?) o pulsa **?** en el encabezado. El **?** del inspector abre la tarea seleccionada. En **Ajustes → Idioma**, elige Español o English; la ayuda cambia con la interfaz y funciona sin conexión. Incluye datos sintéticos que puedes guardar desde Primeros pasos.
+
+Open **Help → VAPULA Help** (⌘?) or use **?** in the header. The inspector’s **?** opens the selected task. Choose Español or English under **Settings → Language**; help follows the interface and works offline. Getting started includes synthetic data you can save locally.
+
+[Guía completa en español](docs/help/es.md) · [Complete English guide](docs/help/en.md) · [Mantener la ayuda](docs/help/README.md)
+
 ## Simplicidad con impacto
 
 **Concéntrate en lo que vale la pena.** Creamos herramientas nativas para Mac que reúnen lo necesario en un flujo claro: menos pasos repetidos, decisiones visibles y control sobre tu trabajo. En VAPULA, eso significa seguir una pregunta desde la tabla original hasta un resultado con procedencia.

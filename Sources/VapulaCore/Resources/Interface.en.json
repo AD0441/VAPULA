@@ -788,5 +788,22 @@
   "Sentido": "Direction",
   "Ascendente": "Ascending",
   "Descendente": "Descending",
-  "Los valores ausentes se sitúan al final.": "Missing values are placed last."
+  "Los valores ausentes se sitúan al final.": "Missing values are placed last.",
+  "Ayuda de VAPULA": "VAPULA Help",
+  "Glosario": "Glossary",
+  "Problemas frecuentes": "Troubleshooting",
+  "Abrir ayuda de esta sección": "Open help for this section",
+  "Buscar en la ayuda": "Search help",
+  "Borrar búsqueda": "Clear search",
+  "Sin coincidencias. Prueba otro término o borra la búsqueda.": "No matches. Try another term or clear the search.",
+  "No se pudo abrir la ayuda": "Could not open help",
+  "Guardar datos de ejemplo…": "Save example data…",
+  "Guardar datos de ejemplo": "Save example data",
+  "No se pudo guardar el ejemplo": "Could not save the example",
+  "No se encontró el archivo de ejemplo en la aplicación.": "The example file was not found in the app.",
+  "Ejemplo guardado": "Example saved",
+  "Crea un proyecto e importa el CSV desde la carpeta que elegiste.": "Create a project and import the CSV from the folder you selected.",
+  "Temas relacionados": "Related topics",
+  "En esta página": "On this page",
+  "Los intervalos se aplican al actualizar el gráfico.": "The bin count is applied when the chart is refreshed."
 }

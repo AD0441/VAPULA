@@ -104,6 +104,7 @@ private struct WorkbenchHeader: View {
         Button { workspace.workflowPreview.toggle() } label: { Image(systemName: "rectangle.bottomthird.inset.filled") }.help(L("Vista previa")).accessibilityLabel(L("Vista previa")).accessibilityValue(T(workspace.workflowPreview ? "Visible" : "Oculta"))
         Button { workspace.workflowInspector.toggle() } label: { Image(systemName: "sidebar.right") }.help(L("Inspector")).accessibilityLabel(L("Inspector")).accessibilityValue(T(workspace.workflowInspector ? "Visible" : "Oculto"))
       }
+      HelpButton(topic: "first-result")
       SettingsLink { Image(systemName: "gearshape") }.help(L("Ajustes")).accessibilityLabel(L("Ajustes"))
     }.buttonStyle(.borderless).font(.system(size: 13)).padding(.horizontal, 16).frame(height: 54).background(.bar)
   }

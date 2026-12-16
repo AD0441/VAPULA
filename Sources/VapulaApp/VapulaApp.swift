@@ -7,11 +7,13 @@ import os
 struct VapulaApp: App {
   @NSApplicationDelegateAdaptor(AppDelegate.self) private var delegate
   @State private var workspace = Workspace()
+  @State private var helpNavigation = HelpNavigation()
   @AppStorage("language") private var language = "es"
   @AppStorage("appearance") private var appearance = "system"
   var body: some Scene {
     Window("VAPULA", id: "main") {
       ContentView(workspace: workspace)
+        .environment(helpNavigation)
         .onAppear { delegate.workspace = workspace }
         .environment(\.locale, Locale(identifier: language))
         .onChange(of: language) { _, value in
@@ -24,6 +26,7 @@ struct VapulaApp: App {
     .windowStyle(.hiddenTitleBar)
     .windowResizability(.contentMinSize)
     .commands {
+      VapulaHelpCommands(navigation: helpNavigation)
       CommandGroup(replacing: .newItem) {
         Button(L("Nuevo proyecto…"), action: workspace.createProject).keyboardShortcut("n")
         Button(L("Abrir proyecto…"), action: workspace.openProject).keyboardShortcut("o")
@@ -77,6 +80,14 @@ struct VapulaApp: App {
         Toggle(L("Inspector"), isOn: $workspace.workflowInspector).keyboardShortcut("3", modifiers: [.command, .option])
       }
     }
+    Window(L("Ayuda de VAPULA"), id: "help") {
+      HelpView().environment(helpNavigation)
+        .environment(\.locale, Locale(identifier: language))
+        .preferredColorScheme(appearance == "dark" ? .dark : appearance == "light" ? .light : nil)
+        .frame(minWidth: 760, minHeight: 520)
+    }
+    .defaultSize(width: 1060, height: 760)
+    .windowResizability(.contentMinSize)
     Settings { SettingsView().environment(\.locale, Locale(identifier: language)) }
   }
 }
