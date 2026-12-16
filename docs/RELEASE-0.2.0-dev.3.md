@@ -10,6 +10,6 @@ Actualización preliminar hacia 0.2, con build interna **0.2.0 (6d3)**.
 
 **Validación local:** 93 pruebas optimizadas en 20 suites, equivalencia de idiomas/enlaces y recorrido sintético importar → analizar → imputar → exportar PDF/Markdown → reabrir. La app 6d3 está instalada, su ayuda visible fue confirmada por el autor y sus 41 archivos y firma estricta ad hoc se verificaron. [Detalle y pendientes](HELP-2026-12-16.md).
 
-**Publicación:** preparada; la confirmación de CI, ZIP descargado y suma se añadirá después de completarlas. No se presenta como entrega final 0.2.0.
+**Publicación comprobada:** [CI satisfactoria](https://github.com/AD0441/VAPULA/actions/runs/49881202676) sobre `6615af2`; ZIP descargado públicamente, suma SHA-256, firma estricta ad hoc y 41 archivos coincidentes con la app instalada. [Integridad](evidence/bundle-integrity-0.2.0-dev.3.json). `SHA256SUMS.txt` se publica junto al ZIP. No se presenta como entrega final 0.2.0.
 
 Distribución para Apple Silicon; destino mínimo macOS 14 y comprobación local en macOS 27.3. Developer ID/notarización, otros equipos y las verificaciones visuales pendientes conservan su alcance. [Estado](STATUS.md).

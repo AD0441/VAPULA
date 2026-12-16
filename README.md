@@ -6,9 +6,9 @@
   <p>
     <img alt="macOS 14 o posterior" src="https://img.shields.io/badge/macOS-14%2B-183B4A?style=flat-square&amp;logo=apple&amp;logoColor=white">
     <img alt="Apple Silicon" src="https://img.shields.io/badge/Apple_Silicon-arm64-365D72?style=flat-square">
-    <img alt="Versión 0.2.0-dev.2" src="https://img.shields.io/badge/versi%C3%B3n-0.2.0--dev.2-58616B?style=flat-square">
+    <img alt="Versión 0.2.0-dev.3" src="https://img.shields.io/badge/versi%C3%B3n-0.2.0--dev.3-58616B?style=flat-square">
   </p>
-  <p><a href="https://github.com/AD0441/VAPULA/releases/tag/v0.2.0-dev.2">Descargar 0.2.0-dev.2</a> · <a href="#qué-nos-diferencia">Ventajas</a> · <a href="#en-uso">En uso</a> · <a href="#empezar">Empezar</a> · <a href="docs/LIMITATIONS.md">Alcance</a> · <a href="docs/REQUIREMENTS.md">Requisitos</a> · <a href="docs/STATUS.md">Pendientes</a> · <a href="https://ko-fi.com/C0C51WQ1T0">Apoyar</a></p>
+  <p><a href="https://github.com/AD0441/VAPULA/releases/tag/v0.2.0-dev.3">Descargar 0.2.0-dev.3</a> · <a href="#qué-nos-diferencia">Ventajas</a> · <a href="#en-uso">En uso</a> · <a href="#empezar">Empezar</a> · <a href="docs/LIMITATIONS.md">Alcance</a> · <a href="docs/REQUIREMENTS.md">Requisitos</a> · <a href="docs/STATUS.md">Pendientes</a> · <a href="https://ko-fi.com/C0C51WQ1T0">Apoyar</a></p>
 </div>
 
 ![VAPULA: aplicación en su entorno de trabajo, logo sobre el nombre y eslogan. Simplicidad con impacto.](docs/assets/promo/photographic-cover.png)
@@ -19,7 +19,9 @@
 
 **Creado por Sebastián Pastén F.** Forma parte de la misma familia de herramientas para Mac que [METATRON](https://github.com/AD0441/METATRON), [PAIMON](https://github.com/AD0441/PAIMON) y [RAZIEL](https://github.com/AD0441/RAZIEL). Su motor usa [DuckDB Swift oficial](https://github.com/duckdb/duckdb-swift); la interfaz, el flujo y la identidad son propios.
 
-**Versión preliminar de desarrollo. [VAPULA 0.2.0-dev.2, para Apple Silicon](https://github.com/AD0441/VAPULA/releases/tag/v0.2.0-dev.2).** Build interna 0.2.0 (6d2). Incluye diez métodos estadísticos, ocho formas de gráfico y exportación PDF/Markdown con figuras. La validación local comprende **90 pruebas optimizadas en 19 suites**, junto a la confirmación manual del autor de las acciones del flujo y la ordenación. Consulta [validación y cobertura](docs/VALIDATION.md), [límites efectivos](docs/LIMITATIONS.md) e [historial de cambios](CHANGELOG.md).
+**Versión preliminar de desarrollo. [VAPULA 0.2.0-dev.3, para Apple Silicon](https://github.com/AD0441/VAPULA/releases/tag/v0.2.0-dev.3).** Build interna 0.2.0 (6d3). Incluye ayuda ES/EN sin conexión, diez métodos estadísticos, ocho formas de gráfico y exportación PDF/Markdown con figuras. La validación local comprende **93 pruebas optimizadas en 20 suites**, con [CI satisfactoria](https://github.com/AD0441/VAPULA/actions/runs/49881202676), ZIP descargado y cotejado con la app instalada. La apertura de la ayuda fue confirmada por el autor. Consulta [validación y cobertura](docs/VALIDATION.md), [límites efectivos](docs/LIMITATIONS.md) e [historial de cambios](CHANGELOG.md).
+
+**Novedades de 0.2.0-dev.3 · 16 de diciembre de 2026.** Ayuda nativa en español e inglés desde el menú y el inspector: primeros pasos, tareas, glosario, problemas frecuentes, búsqueda y un CSV de demostración guardable. [Guías y alcance de la comprobación](docs/HELP-2026-12-16.md).
 
 **Novedades de 0.2.0-dev.2 · 1 de diciembre de 2026.** El código incorpora nombres y notas por caja, duplicado de configuración, rehacer y orden ascendente/descendente. La build local 0.2.0 (6d2) pasó 90 pruebas en 19 suites. El autor confirmó el funcionamiento de nombres/notas, duplicado, deshacer/rehacer y el control de ordenación en esta build. [Referencias, decisiones y comprobación](docs/CRAFT-0.2-WORKFLOW.md).
 
@@ -33,7 +35,7 @@ La [lista de requisitos](docs/REQUIREMENTS.md) recoge lo acordado, las mejoras y
 
 ## Ayuda / Help
 
-Disponible en la build de desarrollo 6d3. La descarga pública 0.2.0-dev.2 es anterior a esta ayuda. / Available in development build 6d3; the public 0.2.0-dev.2 download predates this help.
+Incluida en la descarga 0.2.0-dev.3 (build 6d3). / Included in the 0.2.0-dev.3 download (build 6d3).
 
 Abre **Ayuda → Ayuda de VAPULA** (⌘?) o pulsa **?** en el encabezado. El **?** del inspector abre la tarea seleccionada. En **Ajustes → Idioma**, elige Español o English; la ayuda cambia con la interfaz y funciona sin conexión. Incluye datos sintéticos que puedes guardar desde Primeros pasos.
 
@@ -144,7 +146,7 @@ El perfil y los gráficos agregados utilizan todo el conjunto. Dispersión, lín
 
 ## Empezar
 
-[Descargar VAPULA 0.2.0-dev.2 para Apple Silicon](https://github.com/AD0441/VAPULA/releases/tag/v0.2.0-dev.2) · [Código fuente](https://github.com/AD0441/VAPULA)
+[Descargar VAPULA 0.2.0-dev.3 para Apple Silicon](https://github.com/AD0441/VAPULA/releases/tag/v0.2.0-dev.3) · [Código fuente](https://github.com/AD0441/VAPULA)
 
 1. Descarga el ZIP de la versión preliminar, descomprímelo y abre `VAPULA.app`.
 2. Crea un proyecto `.vapula` e importa tu CSV, TSV o Parquet.
@@ -152,7 +154,7 @@ El perfil y los gráficos agregados utilizan todo el conjunto. Dispersión, lín
 
 Para empezar con datos de demostración, descarga [laboratorio.csv](Tests/VapulaTests/Fixtures/laboratorio.csv): contiene 31 filas sintéticas, ausentes, duplicados y un valor extremo.
 
-**Requisitos:** Apple Silicon y macOS 14 como mínimo de compilación. La build 6d2 se ejecutó en el Mac de desarrollo con macOS 27.3; la compatibilidad con otros macOS todavía necesita validación en esos equipos. Firma **ad hoc**, sin Developer ID ni notarización. Si macOS impide abrir la descarga, consulta [la guía de apertura de Apple](https://support.apple.com/es-cl/102445); no desactives Gatekeeper globalmente. El archivo `SHA256SUMS.txt` se publica junto al ZIP en la misma release.
+**Requisitos:** Apple Silicon y macOS 14 como mínimo de compilación. La build 6d3 se ejecutó en el Mac de desarrollo con macOS 27.3; la compatibilidad con otros macOS todavía necesita validación en esos equipos. Firma **ad hoc**, sin Developer ID ni notarización. Si macOS impide abrir la descarga, consulta [la guía de apertura de Apple](https://support.apple.com/es-cl/102445); no desactives Gatekeeper globalmente. El archivo `SHA256SUMS.txt` se publica junto al ZIP en la misma release.
 
 El usuario final no necesita Python, R, Homebrew ni Xcode para ejecutar el bundle. Usa la aplicación actualizada con proyectos que incorporen las nuevas operaciones; las compilaciones antiguas no pueden leer esos pasos.
 

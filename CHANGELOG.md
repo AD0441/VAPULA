@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.0-dev.3 · 2026-12-16
+
+- Add complete offline Spanish/English task help, glossary, troubleshooting, data requirements and contextual help buttons.
+- Add search, section navigation and saveable synthetic example data; use the existing interface label catalog.
+- Correct the histogram hint to match the current chart inspector.
+- Pass 93 release tests in 20 suites and CI; verify the published archive against all 41 installed app files.
+- Preserve the bounded visual review and accessibility/cross-Mac limitations. See docs/HELP-2026-12-16.md.
+
 ## 0.2.0-dev.2 · 2026-12-01
 
 - Persist custom workflow node names and notes while preserving automatic task labels and applied results.
